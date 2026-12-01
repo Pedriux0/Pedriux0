@@ -8,9 +8,9 @@ I build web applications, then build and secure the infrastructure they run on, 
 
 📍 Toronto, ON · 🎓 Mohawk College, Dec 2026 · ✅ **Open to full-time roles from January 2027**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-juanpnaranjo.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://juanpnaranjo.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-juanpnaranjo.com-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwTTEyIDJhMTUgMTUgMCAwIDEgMCAyME0xMiAyYTE1IDE1IDAgMCAwIDAgMjAiLz48L3N2Zz4%3D)](https://juanpnaranjo.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan_Naranjo-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/juan-naranjo-a7a72b276/)
-[![Email](https://img.shields.io/badge/Email-juan%40juanpnaranjo.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juan@juanpnaranjo.com)
+[![Email](https://img.shields.io/badge/Email-juan%40juanpnaranjo.com-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:juan@juanpnaranjo.com)
 
 [![AWS Certified Solutions Architect – Associate](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=flat-square)](https://www.credly.com/badges/06570130-286d-4e0d-994d-436bc341c647/public_url)
 [![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat-square&logo=comptia&logoColor=white)](https://www.credly.com/badges/28bf80cd-31ca-46cc-ace3-8d305c52766f/public_url)
