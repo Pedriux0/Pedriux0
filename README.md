@@ -1,6 +1,6 @@
 <div align="center">
 
-# Juan Pablo Naranjo
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,50:7B3FE4,100:FF9900&height=170&section=header&text=Juan%20Pablo%20Naranjo&fontSize=46&fontColor=ffffff&fontAlignY=36" alt="Juan Pablo Naranjo" width="100%" />
 
 **Cloud & DevOps · Full-Stack Developer · Security-minded**
 
@@ -8,27 +8,27 @@ I build web applications, then build and secure the infrastructure they run on, 
 
 📍 Toronto, ON · 🎓 Mohawk College, Dec 2026 · ✅ **Open to full-time roles from January 2027**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-juanpnaranjo.com-0A66C2?style=for-the-badge)](https://juanpnaranjo.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-juanpnaranjo.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://juanpnaranjo.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan_Naranjo-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/juan-naranjo-a7a72b276/)
-[![Email](https://img.shields.io/badge/Email-juan%40juanpnaranjo.com-0A66C2?style=for-the-badge)](mailto:juan@juanpnaranjo.com)
+[![Email](https://img.shields.io/badge/Email-juan%40juanpnaranjo.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juan@juanpnaranjo.com)
 
 [![AWS Certified Solutions Architect – Associate](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=flat-square)](https://www.credly.com/badges/06570130-286d-4e0d-994d-436bc341c647/public_url)
-[![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat-square)](https://www.credly.com/badges/28bf80cd-31ca-46cc-ace3-8d305c52766f/public_url)
+[![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat-square&logo=comptia&logoColor=white)](https://www.credly.com/badges/28bf80cd-31ca-46cc-ace3-8d305c52766f/public_url)
 [![Microsoft Azure Fundamentals](https://img.shields.io/badge/Azure-AZ--900-0078D4?style=flat-square)](https://www.credly.com/badges/70016af8-3ecc-41fb-abbf-7f4b13a818e6/public_url)
 
 </div>
 
-## At a glance
+## ✨ At a glance
 
-- **Cloud & IaC:** Terraform on AWS (VPC, ALB + ACM, WAFv2, private RDS, KMS, Secrets Manager), k3s, Docker, Linux, NGINX
-- **Full-stack:** React, TypeScript, Node, Express, MySQL, Python. Shipped and maintain **3 client sites** as a freelancer (Apr 2025 – Oct 2026)
-- **Security:** CompTIA Security+, TryHackMe top 4%, PortSwigger Web Security Academy
-- **Recognition:** 🥇 1st place, Terraform challenge, AWS Student Community Day (Sheridan College)
-- **How I work:** secrets never live in code, and every project below says plainly what is built and what is still in progress
+- ☁️ **Cloud & IaC:** Terraform on AWS (VPC, ALB + ACM, WAFv2, private RDS, KMS, Secrets Manager), k3s, Docker, Linux, NGINX
+- 💻 **Full-stack:** React, TypeScript, Node, Express, MySQL, Python. Shipped and maintain **3 client sites** as a freelancer (Apr 2025 – Oct 2026)
+- 🛡️ **Security:** CompTIA Security+, TryHackMe top 4%, PortSwigger Web Security Academy
+- 🥇 **Recognition:** 1st place, Terraform challenge, AWS Student Community Day (Sheridan College)
+- 🧭 **How I work:** secrets never live in code, and every project below says plainly what is built and what is still in progress
 
-## Featured: Client Hosting as Code
+## 🏗️ Featured: Client Hosting as Code
 
-**[client-hosting-iac](https://github.com/Pedriux0/client-hosting-iac)** · 🟡 In progress (code only, nothing applied yet)
+**[client-hosting-iac](https://github.com/Pedriux0/client-hosting-iac)** · ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) code only, nothing applied yet
 
 The AWS environment I'd want for hosting small-business client sites, written entirely in Terraform: a two-AZ VPC, a private database, TLS at the load balancer, a web application firewall, and encryption keys and secrets kept out of the code.
 
@@ -43,6 +43,16 @@ flowchart LR
     sm["Secrets Manager<br/>database credentials"]
     kms["KMS key"] -. "encrypts" .-> rds
     kms -. "encrypts" .-> sm
+
+    classDef ext fill:#E7ECF3,stroke:#6E7681,color:#1F2328
+    classDef net fill:#8C4FFF,stroke:#5A2FB0,color:#ffffff
+    classDef sec fill:#DD344C,stroke:#A1162B,color:#ffffff
+    classDef db fill:#2E73B8,stroke:#1B4F80,color:#ffffff
+    class user ext
+    class alb net
+    class waf,kms,sm sec
+    class rds db
+    style vpc fill:#FFF4E5,stroke:#FF9900,stroke-width:2px,color:#1F2328
 ```
 
 <!-- CI_CHECKS_START -->
@@ -51,40 +61,40 @@ flowchart LR
 
 Design decisions and trade-offs are written up in [DECISIONS.md](https://github.com/Pedriux0/client-hosting-iac/blob/main/DECISIONS.md).
 
-## Projects
+## 🚀 Projects
 
-🟢 Live · 🟡 In progress · 🔒 Private
+![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) ![Private](https://img.shields.io/badge/Private-6E7681?style=flat-square)
 
-### Cloud & DevOps
-
-| Project | Status | What it shows |
-|---|---|---|
-| [client-hosting-iac](https://github.com/Pedriux0/client-hosting-iac) | 🟡 | Terraform on AWS: two-AZ VPC, ALB + ACM, WAFv2, private RDS, KMS, Secrets Manager |
-| [BEE build map](https://map.lowbee.app) | 🟡 | Battery forecast service on single-node k3s, provisioned with Terraform, built with a collaborator |
-| [Beer-Demand-Planning-Mini-Stack](https://github.com/Pedriux0/Beer-Demand-Planning-Mini-Stack) | 🟢 | Small data stack with its own CI pipeline |
-
-### Security
+### ☁️ Cloud & DevOps
 
 | Project | Status | What it shows |
 |---|---|---|
-| [cloudguard](https://github.com/Pedriux0/cloudguard) | 🟢 | Read-only AWS audit CLI: 12 checks (11 mapped to CIS, 1 to AWS FSBP), MFA-session support, 64 tests |
-| [aiops-agent](https://github.com/Pedriux0/aiops-agent) | 🟢 | Anomaly detection that routes every action to AUTO, CONFIRM or ESCALATE |
+| [client-hosting-iac](https://github.com/Pedriux0/client-hosting-iac) | ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) | Terraform on AWS: two-AZ VPC, ALB + ACM, WAFv2, private RDS, KMS, Secrets Manager |
+| [BEE build map](https://map.lowbee.app) | ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) | Battery forecast service on single-node k3s, provisioned with Terraform, built with a collaborator |
+| [Beer-Demand-Planning-Mini-Stack](https://github.com/Pedriux0/Beer-Demand-Planning-Mini-Stack) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Small data stack with its own CI pipeline |
 
-### Full-stack
-
-| Project | Status | What it shows |
-|---|---|---|
-| [inventory-ordering-portal](https://github.com/Pedriux0/inventory-ordering-portal) | 🟢 | Capstone: 3 user roles, 221 tests in a 6-job GitHub Actions pipeline on pull requests |
-| [daily-bugle-newsroom](https://github.com/Pedriux0/daily-bugle-newsroom) | 🟢 | Personal newsroom from publisher RSS (GNews and Google News as fallbacks), YouTube Data API and NYC Open Data, $0 per visit; caches serve the last good copy when a source fails |
-| [juanpnaranjo.com](https://juanpnaranjo.com) | 🟢 | My portfolio: React, Vite, Tailwind |
-
-### AI
+### 🛡️ Security
 
 | Project | Status | What it shows |
 |---|---|---|
-| Delman | 🔒 | My private AI assistant, running a local model on my own hardware (~59 tokens/s). The agent is capped at 6 steps and 60 seconds, refuses any tool not on its allowlist, and passed 12 of 12 prompt-injection tests |
+| [cloudguard](https://github.com/Pedriux0/cloudguard) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Read-only AWS audit CLI: 12 checks (11 mapped to CIS, 1 to AWS FSBP), MFA-session support, 64 tests |
+| [aiops-agent](https://github.com/Pedriux0/aiops-agent) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Anomaly detection that routes every action to AUTO, CONFIRM or ESCALATE |
 
-## Client work (freelance, Apr 2025 – Oct 2026)
+### 💻 Full-stack
+
+| Project | Status | What it shows |
+|---|---|---|
+| [inventory-ordering-portal](https://github.com/Pedriux0/inventory-ordering-portal) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Capstone: 3 user roles, 221 tests in a 6-job GitHub Actions pipeline on pull requests |
+| [daily-bugle-newsroom](https://github.com/Pedriux0/daily-bugle-newsroom) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Personal newsroom from publisher RSS (GNews and Google News as fallbacks), YouTube Data API and NYC Open Data, $0 per visit; caches serve the last good copy when a source fails |
+| [juanpnaranjo.com](https://juanpnaranjo.com) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | My portfolio: React, Vite, Tailwind |
+
+### 🤖 AI
+
+| Project | Status | What it shows |
+|---|---|---|
+| Delman | ![Private](https://img.shields.io/badge/Private-6E7681?style=flat-square) | My private AI assistant, running a local model on my own hardware (~59 tokens/s). The agent is capped at 6 steps and 60 seconds, refuses any tool not on its allowlist, and passed 12 of 12 prompt-injection tests |
+
+## 🤝 Client work (freelance, Apr 2025 – Oct 2026)
 
 | Client | What I delivered |
 |---|---|
@@ -94,11 +104,20 @@ Design decisions and trade-offs are written up in [DECISIONS.md](https://github.
 
 Recommendations from these clients are on my [LinkedIn](https://www.linkedin.com/in/juan-naranjo-a7a72b276/).
 
-## Tech
+## 🧰 Tech
 
-**Cloud & infrastructure:** AWS · Terraform · Docker · Kubernetes (k3s) · Linux · NGINX · GitHub Actions
-**Languages & frameworks:** TypeScript · JavaScript · Python · React · Node · Express · SQL (MySQL)
-**Security:** IAM least privilege · secrets management · CIS benchmarks · web security testing
+**Cloud & infrastructure**
+
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes (k3s)](https://img.shields.io/badge/Kubernetes_(k3s)-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![NGINX](https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**Languages & frameworks**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Node](https://img.shields.io/badge/Node-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![SQL (MySQL)](https://img.shields.io/badge/SQL_(MySQL)-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Security**
+
+![IAM least privilege](https://img.shields.io/badge/IAM_least_privilege-DD344C?style=flat-square) ![Secrets management](https://img.shields.io/badge/Secrets_management-DD344C?style=flat-square) ![CIS benchmarks](https://img.shields.io/badge/CIS_benchmarks-DD344C?style=flat-square) ![Web security testing](https://img.shields.io/badge/Web_security_testing-DD344C?style=flat-square)
 
 ---
 
@@ -107,5 +126,7 @@ Recommendations from these clients are on my [LinkedIn](https://www.linkedin.com
 I believe life, privacy and data deserve protecting, and I build that way.
 
 **[juanpnaranjo.com](https://juanpnaranjo.com) · [LinkedIn](https://www.linkedin.com/in/juan-naranjo-a7a72b276/) · juan@juanpnaranjo.com**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9900,50:7B3FE4,100:0A66C2&height=110&section=footer" alt="" width="100%" />
 
 </div>
