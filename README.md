@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,50:7B3FE4,100:FF9900&height=170&section=header&text=Juan%20Pablo%20Naranjo&fontSize=46&fontColor=ffffff&fontAlignY=36" alt="Juan Pablo Naranjo" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,50:7B3FE4,100:FF9900&height=170&section=header&text=Juan%20Naranjo&fontSize=46&fontColor=ffffff&fontAlignY=36" alt="Juan Pablo Naranjo" width="100%" />
 
 **Cloud & DevOps · Full-Stack Developer · Security-minded**
 
