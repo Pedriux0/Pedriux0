@@ -20,10 +20,8 @@ I build web applications, then build and secure the infrastructure they run on, 
 
 ## ✨ At a glance
 
-- ☁️ **Cloud & IaC:** Terraform on AWS (VPC, ALB + ACM, WAFv2, private RDS, KMS, Secrets Manager), k3s, Docker, Linux, NGINX
-- 💻 **Full-stack:** React, TypeScript, Node, Express, MySQL, Python. Shipped and maintain **3 client sites** as a freelancer (Apr 2025 – Oct 2026)
-- 🛡️ **Security:** CompTIA Security+, TryHackMe top 4%, PortSwigger Web Security Academy
-- 🥇 **Recognition:** 1st place, Terraform challenge, AWS Student Community Day (Sheridan College)
+- ☁️ **Cloud, DevOps & full-stack:** Terraform on AWS, k3s, Docker, React, TypeScript, Node. Shipped and maintain **3 client sites** as a freelancer (Apr 2025 – Oct 2026)
+- 🛡️ **Security:** CompTIA Security+, TryHackMe top 4%, PortSwigger Web Security Academy · 🥇 1st place, Terraform challenge, AWS Student Community Day (Sheridan College)
 - 🧭 **How I work:** secrets never live in code, and every project below says plainly what is built and what is still in progress
 
 ## 🏗️ Featured: Client Hosting as Code
@@ -65,34 +63,17 @@ Design decisions and trade-offs are written up in [DECISIONS.md](https://github.
 
 ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) ![Private](https://img.shields.io/badge/Private-6E7681?style=flat-square)
 
-### ☁️ Cloud & DevOps
-
-| Project | Status | What it shows |
-|---|---|---|
-| [client-hosting-iac](https://github.com/Pedriux0/client-hosting-iac) | ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) | Terraform on AWS: two-AZ VPC, ALB + ACM, WAFv2, private RDS, KMS, Secrets Manager |
-| [BEE build map](https://map.lowbee.app) | ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) | Battery forecast service on single-node k3s, provisioned with Terraform, built with a collaborator |
-| [Beer-Demand-Planning-Mini-Stack](https://github.com/Pedriux0/Beer-Demand-Planning-Mini-Stack) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Small data stack with its own CI pipeline |
-
-### 🛡️ Security
-
-| Project | Status | What it shows |
-|---|---|---|
-| [cloudguard](https://github.com/Pedriux0/cloudguard) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Read-only AWS audit CLI: 12 checks (11 mapped to CIS, 1 to AWS FSBP), MFA-session support, 64 tests |
-| [aiops-agent](https://github.com/Pedriux0/aiops-agent) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Anomaly detection that routes every action to AUTO, CONFIRM or ESCALATE |
-
-### 💻 Full-stack
-
-| Project | Status | What it shows |
-|---|---|---|
-| [inventory-ordering-portal](https://github.com/Pedriux0/inventory-ordering-portal) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Capstone: 3 user roles, 221 tests in a 6-job GitHub Actions pipeline on pull requests |
-| [daily-bugle-newsroom](https://github.com/Pedriux0/daily-bugle-newsroom) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Personal newsroom from publisher RSS (GNews and Google News as fallbacks), YouTube Data API and NYC Open Data, $0 per visit; caches serve the last good copy when a source fails |
-| [juanpnaranjo.com](https://juanpnaranjo.com) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | My portfolio: React, Vite, Tailwind |
-
-### 🤖 AI
-
-| Project | Status | What it shows |
-|---|---|---|
-| Delman | ![Private](https://img.shields.io/badge/Private-6E7681?style=flat-square) | My private AI assistant, running a local model on my own hardware (~59 tokens/s). The agent is capped at 6 steps and 60 seconds, refuses any tool not on its allowlist, and passed 12 of 12 prompt-injection tests |
+| | Project | Status | What it shows |
+|---|---|---|---|
+| ☁️ | [client-hosting-iac](https://github.com/Pedriux0/client-hosting-iac) | ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) | Terraform on AWS: two-AZ VPC, ALB + ACM, WAFv2, private RDS, KMS, Secrets Manager |
+| ☁️ | [BEE build map](https://map.lowbee.app) | ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) | Battery forecast service on single-node k3s, provisioned with Terraform, built with a collaborator |
+| 🛡️ | [cloudguard](https://github.com/Pedriux0/cloudguard) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Read-only AWS audit CLI: 12 checks (11 mapped to CIS, 1 to AWS FSBP), MFA-session support, 64 tests · [demo](https://github.com/Pedriux0/cloudguard/blob/main/docs/demo.gif) |
+| 🛡️ | [aiops-agent](https://github.com/Pedriux0/aiops-agent) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Z-score + Isolation Forest anomaly detection; a policy engine routes each incident to AUTO, CONFIRM or ESCALATE, with phone push alerts · [video](https://youtu.be/aRi1Jj5Dbv0) |
+| 💻 | [inventory-ordering-portal](https://github.com/Pedriux0/inventory-ordering-portal) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Capstone: 3 user roles, 221 tests in a 6-job GitHub Actions pipeline on pull requests · [live site](https://inventoryorderingportal.cloud) |
+| 💻 | [daily-bugle-newsroom](https://github.com/Pedriux0/daily-bugle-newsroom) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Personal newsroom from publisher RSS (GNews and Google News as fallbacks), YouTube Data API and NYC Open Data, $0 per visit; caches serve the last good copy when a source fails |
+| 💻 | [juanpnaranjo.com](https://juanpnaranjo.com) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | My portfolio: React, Vite, Tailwind |
+| ☁️ | [Beer-Demand-Planning-Mini-Stack](https://github.com/Pedriux0/Beer-Demand-Planning-Mini-Stack) | ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) | Demand forecasting pipeline (pandas, scikit-learn) and a React dashboard, with its own CI pipeline; dashboard not published yet |
+| 🤖 | Delman | ![Private](https://img.shields.io/badge/Private-6E7681?style=flat-square) | My private AI assistant, running a local model on my own hardware (~59 tokens/s). The agent is capped at 6 steps and 60 seconds, refuses any tool not on its allowlist, and passed 12 of 12 prompt-injection tests |
 
 ## 🤝 Client work (freelance, Apr 2025 – Oct 2026)
 
