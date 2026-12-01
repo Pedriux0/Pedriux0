@@ -18,7 +18,7 @@ I build web applications, then build and secure the infrastructure they run on, 
 
 </div>
 
-## ✨ At a glance
+## ✨ At First
 
 - ☁️ **Cloud, DevOps & full-stack:** Terraform on AWS, k3s, Docker, React, TypeScript, Node. Shipped and maintain **3 client sites** as a freelancer (Apr 2025 – Oct 2026)
 - 🛡️ **Security:** CompTIA Security+, TryHackMe top 4%, PortSwigger Web Security Academy · 🥇 1st place, Terraform challenge, AWS Student Community Day (Sheridan College)
@@ -75,7 +75,7 @@ Design decisions and trade-offs are written up in [DECISIONS.md](https://github.
 | 💻 | [daily-bugle-newsroom](https://github.com/Pedriux0/daily-bugle-newsroom) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Personal newsroom from publisher RSS (GNews and Google News as fallbacks), YouTube Data API and NYC Open Data, $0 per visit; caches serve the last good copy when a source fails |
 | 💻 | [juanpnaranjo.com](https://juanpnaranjo.com) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | My portfolio: React, Vite, Tailwind |
 | ☁️ | [Beer-Demand-Planning-Mini-Stack](https://github.com/Pedriux0/Beer-Demand-Planning-Mini-Stack) | ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) | Demand forecasting pipeline (pandas, scikit-learn) and a React dashboard, with its own CI pipeline; dashboard not published yet |
-| 🤖 | Delman | ![Private](https://img.shields.io/badge/Private-6E7681?style=flat-square) | My private AI assistant, running a local model on my own hardware (~59 tokens/s). The agent is capped at 6 steps and 60 seconds, refuses any tool not on its allowlist, and passed 12 of 12 prompt-injection tests |
+| 🤖 | My Own Local LLM AGENT; Delman | ![Private](https://img.shields.io/badge/Private-6E7681?style=flat-square) | My private AI assistant, running a local model on my own hardware (~59 tokens/s). The agent is capped at 6 steps and 60 seconds, refuses any tool not on its allowlist, and passed 12 of 12 prompt-injection tests |
 
 ## 🤝 Client work (freelance, Apr 2025 – Oct 2026)
 
