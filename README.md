@@ -28,16 +28,17 @@ I build web applications, then build and secure the infrastructure they run on, 
 
 **[client-hosting-iac](https://github.com/Pedriux0/client-hosting-iac)** · ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) code only, nothing applied yet
 
-The AWS environment I'd want for hosting small-business client sites, written entirely in Terraform: a two-AZ VPC, a private database, TLS at the load balancer, a web application firewall, and encryption keys and secrets kept out of the code.
+The AWS environment I'd want for hosting small-business client sites, written entirely in Terraform: a two-AZ VPC, a container web tier in an Auto Scaling group, a private database, TLS at the load balancer, a web application firewall, and encryption keys and secrets kept out of the code.
 
 ```mermaid
 flowchart LR
     user["Visitor"] --> alb["Application Load Balancer<br/>TLS certificate from ACM"]
     waf["WAFv2 web ACL"] -. "filters requests" .- alb
     subgraph vpc["VPC across 2 availability zones"]
-        alb
-        rds[("RDS MySQL<br/>private subnets")]
+        alb --> web["Web tier<br/>Auto Scaling group · Docker"]
+        web --> rds[("RDS MySQL<br/>private subnets")]
     end
+    ecr["ECR<br/>container image"] -. "image pull" .-> web
     sm["Secrets Manager<br/>database credentials"]
     kms["KMS key"] -. "encrypts" .-> rds
     kms -. "encrypts" .-> sm
@@ -47,14 +48,15 @@ flowchart LR
     classDef sec fill:#DD344C,stroke:#A1162B,color:#ffffff
     classDef db fill:#2E73B8,stroke:#1B4F80,color:#ffffff
     class user ext
-    class alb net
+    class alb,web net
+    class ecr ext
     class waf,kms,sm sec
     class rds db
     style vpc fill:#FFF4E5,stroke:#FF9900,stroke-width:2px,color:#1F2328
 ```
 
 <!-- CI_CHECKS_START -->
-**Planned for CI:** a cost gate that fails a pull request when the estimated monthly bill passes an approved ceiling, and a check that fails if anything except the load balancer is open to the internet.
+**Checked on every pull request:** a [check](https://github.com/Pedriux0/client-hosting-iac/blob/main/scripts/public_ports_check.py) fails it if anything except the load balancer is open to the internet or the database is public, alongside `terraform fmt`, `validate` and tflint. Actions are pinned to commit SHAs and secrets are scanned with gitleaks. A cost gate is in progress.
 <!-- CI_CHECKS_END -->
 
 Design decisions and trade-offs are written up in [DECISIONS.md](https://github.com/Pedriux0/client-hosting-iac/blob/main/DECISIONS.md).
@@ -65,7 +67,7 @@ Design decisions and trade-offs are written up in [DECISIONS.md](https://github.
 
 | | Project | Status | What it shows |
 |---|---|---|---|
-| ☁️ | [client-hosting-iac](https://github.com/Pedriux0/client-hosting-iac) | ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) | Terraform on AWS: two-AZ VPC, ALB + ACM, WAFv2, private RDS, KMS, Secrets Manager |
+| ☁️ | [client-hosting-iac](https://github.com/Pedriux0/client-hosting-iac) | ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) | Terraform on AWS: two-AZ VPC, ALB + ACM, WAFv2, EC2 Auto Scaling web tier with ECR, private RDS, KMS, Secrets Manager; checked in CI |
 | ☁️ | [BEE build map](https://map.lowbee.app) | ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) | Battery forecast service on single-node k3s, provisioned with Terraform, built with a collaborator |
 | 🛡️ | [cloudguard](https://github.com/Pedriux0/cloudguard) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Read-only AWS audit CLI: 12 checks (11 mapped to CIS, 1 to AWS FSBP), MFA-session support, 64 tests · [demo](https://github.com/Pedriux0/cloudguard/blob/main/docs/demo.gif) |
 | 🛡️ | [aiops-agent](https://github.com/Pedriux0/aiops-agent) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Z-score + Isolation Forest anomaly detection; a policy engine routes each incident to AUTO, CONFIRM or ESCALATE, with phone push alerts · [video](https://youtu.be/aRi1Jj5Dbv0) |
