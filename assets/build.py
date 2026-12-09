@@ -6,6 +6,7 @@ Everything is plain SVG with CSS animation inside the file, so it works on GitHu
 (no JavaScript, no external fonts or images) and stops moving for people who ask
 their system for reduced motion. Colours are the portfolio's Night Signal palette.
 """
+import json, os
 import math
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -204,6 +205,20 @@ TECH = [
 ]
 
 
+ICONS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "icons.json")))
+# Brand logos: Simple Icons (CC0). Security and AWS glyphs are drawn here.
+
+
+def icon(item, col):
+    ic = ICONS.get(item)
+    if not ic:
+        return ""
+    if ic["mode"] == "fill":
+        return f'<path transform="translate(14 8) scale(0.75)" d="{ic["d"]}" fill="{col}"/>'
+    return (f'<path transform="translate(14 8) scale(0.75)" d="{ic["d"]}" fill="none" stroke="{col}" '
+            f'stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>')
+
+
 def tech(t, theme):
     W = 1200
     fs, cw, ph, gap = 15, 9.0, 34, 10
@@ -214,7 +229,8 @@ def tech(t, theme):
         y += 26
         x = 24
         for item in items:
-            w = len(item) * cw + 30
+            ico = icon(item, col)
+            w = len(item) * cw + 30 + (26 if ico else 0)
             if x + w > W - 24:
                 x, y = 24, y + ph + gap
             fill_op = "0.12" if theme == "dark" else "0.08"
@@ -222,7 +238,7 @@ def tech(t, theme):
                 f'<g transform="translate({x:.0f} {y})">'
                 f'<path d="M0 0 H{w - 8:.0f} L{w:.0f} 8 V{ph} H0 Z" fill="{col}" fill-opacity="{fill_op}" stroke="{col}" stroke-opacity="0.55"/>'
                 f'<rect x="0" y="0" width="3" height="{ph}" fill="{col}"/>'
-                f'<text class="chip" x="16" y="{ph / 2 + 5:.0f}" fill="{t["text"]}">{escape(item)}</text></g>'
+                f'{ico}<text class="chip" x="{42 if ico else 16}" y="{ph / 2 + 5:.0f}" fill="{t["text"]}">{escape(item)}</text></g>'
             )
             x += w + gap
         y += ph + 22
