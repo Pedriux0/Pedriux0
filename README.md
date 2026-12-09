@@ -37,10 +37,7 @@
 
 ## 🐝 Featured: BEE
 
-<a href="https://map.lowbee.app"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/bee-dark.svg" />
-  <img src="assets/bee-light.svg" alt="Featured project: BEE, Battery Estimated Expectation. A free iPhone web app that predicts what time your battery will run low and alerts the people who would worry at 10%. In progress: 6 of 9 phases done. Private code. Hosted on a Hostinger VPS, single-node k3s. Since November 2026, built with one contributor, planned in Linear. In an eight-hour simulation its average forecast error was 48 minutes, against 179 for a straight-line estimate. An iOS Shortcut sends readings through a gateway to a Node API and MySQL; a forecast worker uses Environment Canada GeoMet weather and sends the 10% alert. Terraform manages DNS and cluster add-ons, CI scans and digest-pins every image, WireGuard keeps the app private. Security by design: no passwords, no location data, tokens stored only as hashes, raw readings deleted after 30 days, private behind WireGuard, and the first image scan caught a critical CVE." width="100%" />
-</picture></a>
+<a href="https://map.lowbee.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bee-dark.svg" /><img src="assets/bee-light.svg" alt="Featured project: BEE, Battery Estimated Expectation. A free iPhone web app that predicts what time your battery will run low and alerts the people who would worry at 10%. In progress: 6 of 9 phases done. Private code. Hosted on a Hostinger VPS, single-node k3s. Since November 2026, built with one contributor, planned in Linear. In an eight-hour simulation its average forecast error was 48 minutes, against 179 for a straight-line estimate. An iOS Shortcut sends readings through a gateway to a Node API and MySQL; a forecast worker uses Environment Canada GeoMet weather and sends the 10% alert. Terraform manages DNS and cluster add-ons, CI scans and digest-pins every image, WireGuard keeps the app private. Security by design: no passwords, no location data, tokens stored only as hashes, raw readings deleted after 30 days, private behind WireGuard, and the first image scan caught a critical CVE." width="100%" /></picture></a>
 
 <p align="center"><sub><a href="https://map.lowbee.app">Follow the build on the public build map ↗</a> · code is in a private repo</sub></p>
 
