@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="1200" height="90" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="f" x1="0" x2="1">
+      <stop offset="0" stop-color="#C8126F"/><stop offset="0.5" stop-color="#6A22D6"/><stop offset="1" stop-color="#00808F"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .w1 { animation: drift 9s ease-in-out infinite alternate; }
+    .w2 { animation: drift 13s ease-in-out infinite alternate-reverse; }
+    @keyframes drift { to { transform: translateX(-120px); } }
+    @media (prefers-reduced-motion: reduce){ * { animation: none !important; } }
+  </style>
+  <path class="w1" d="M-200 50 C 100 10, 300 90, 600 50 S 1100 10, 1400 50 V90 H-200 Z" fill="url(#f)" opacity="0.35"/>
+  <path class="w2" d="M-200 62 C 150 30, 350 100, 650 62 S 1150 30, 1450 62 V90 H-200 Z" fill="url(#f)" opacity="0.6"/>
+</svg>

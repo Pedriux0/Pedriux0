@@ -1,6 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,50:7A2EE8,100:FF2E9C&height=170&section=header&text=Juan%20Naranjo&fontSize=46&fontColor=ffffff&fontAlignY=36" alt="Juan Pablo Naranjo" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+  <img src="assets/header-light.svg" alt="Juan Naranjo: Cloud, full-stack and security developer in Toronto, open January 2027" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg" />
+  <img src="assets/typing-light.svg" alt="Cloud &amp; DevOps: Terraform on AWS, k3s, Docker, GitHub Actions / Full-stack: React, TypeScript, Node, MySQL, Python / Security: Security+, TryHackMe top 4%, ransomware recovery" width="100%" />
+</picture>
 
 **Cloud & DevOps · Full-Stack Developer · Security-minded**
 
@@ -27,6 +35,13 @@ Hybrid, on-site or remote · No sponsorship needed (Post-Graduation Work Permit)
 - 🛡️ **Security:** CompTIA Security+, TryHackMe top 4%, PortSwigger Web Security Academy · 🥇 1st place, Terraform challenge, AWS Student Community Day (Sheridan College)
 - 🧯 **Incident response:** during my IT internship at Sertecpet (Quito), the company was hit by the BlackSuit ransomware group; I spent the rest of the summer restoring virtual machines, rebuilding backups and getting data back to the people who needed it
 - 🧭 **How I work:** secrets never live in code, and every project below says plainly what is built and what is still in progress
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <img src="assets/divider-light.svg" alt="" width="100%" />
+</picture>
+</p>
 
 ## 🏗️ Featured: Client Hosting as Code
 
@@ -65,6 +80,13 @@ flowchart LR
 
 Design decisions and trade-offs are written up in [DECISIONS.md](https://github.com/Pedriux0/client-hosting-iac/blob/main/DECISIONS.md).
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <img src="assets/divider-light.svg" alt="" width="100%" />
+</picture>
+</p>
+
 ## 🚀 Projects
 
 ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) ![Code](https://img.shields.io/badge/Code-1F6FEB?style=flat-square) ![Private](https://img.shields.io/badge/Private-6E7681?style=flat-square)
@@ -83,6 +105,13 @@ Design decisions and trade-offs are written up in [DECISIONS.md](https://github.
 | ☁️ | [Beer-Demand-Planning-Mini-Stack](https://github.com/Pedriux0/Beer-Demand-Planning-Mini-Stack) | ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) | Demand forecasting pipeline (pandas, scikit-learn) and a React dashboard, with its own CI pipeline; dashboard not published yet |
 | 🤖 | My Own Local LLM AGENT; Delman | ![Private](https://img.shields.io/badge/Private-6E7681?style=flat-square) | My private AI assistant, running a local model on my own hardware (~59 tokens/s). The agent is capped at 6 steps and 60 seconds, refuses any tool not on its allowlist, and passed 12 of 12 prompt-injection tests |
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <img src="assets/divider-light.svg" alt="" width="100%" />
+</picture>
+</p>
+
 ## 🤝 Client work (freelance, Apr 2025 – Oct 2026)
 
 | Client | What I delivered |
@@ -93,22 +122,40 @@ Design decisions and trade-offs are written up in [DECISIONS.md](https://github.
 
 Recommendations from these clients are on my [LinkedIn](https://www.linkedin.com/in/juan-naranjo-a7a72b276/).
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <img src="assets/divider-light.svg" alt="" width="100%" />
+</picture>
+</p>
+
 ## 🧰 Tech
 
-**Cloud & infrastructure**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg" />
+  <img src="assets/tech-light.svg" alt="Cloud and infrastructure: AWS, Terraform, Docker, Kubernetes (k3s), Linux, NGINX, GitHub Actions. Languages and frameworks: TypeScript, JavaScript, Python, React, Node, Express, SQL (MySQL). Security: IAM least privilege, secrets management, CIS benchmarks, web security testing, TLS and hardening." width="100%" />
+</picture>
 
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes (k3s)](https://img.shields.io/badge/Kubernetes_(k3s)-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![NGINX](https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <img src="assets/divider-light.svg" alt="" width="100%" />
+</picture>
+</p>
 
-**Languages & frameworks**
+## 🐍 Contributions
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Node](https://img.shields.io/badge/Node-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![SQL (MySQL)](https://img.shields.io/badge/SQL_(MySQL)-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pedriux0/Pedriux0/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Pedriux0/Pedriux0/output/snake-light.svg" alt="A snake eating my GitHub contribution graph" width="100%" />
+</picture>
 
-**Security**
-
-![IAM least privilege](https://img.shields.io/badge/IAM_least_privilege-DD344C?style=flat-square) ![Secrets management](https://img.shields.io/badge/Secrets_management-DD344C?style=flat-square) ![CIS benchmarks](https://img.shields.io/badge/CIS_benchmarks-DD344C?style=flat-square) ![Web security testing](https://img.shields.io/badge/Web_security_testing-DD344C?style=flat-square)
-
----
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <img src="assets/divider-light.svg" alt="" width="100%" />
+</picture>
+</p>
 
 <div align="center">
 
@@ -116,6 +163,9 @@ I believe life, privacy and data deserve protecting, and I build that way.
 
 **[juanpnaranjo.com](https://juanpnaranjo.com) · [LinkedIn](https://www.linkedin.com/in/juan-naranjo-a7a72b276/) · juan@juanpnaranjo.com**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E9C,50:7A2EE8,100:00F0FF&height=110&section=footer" alt="" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+  <img src="assets/footer-light.svg" alt="" width="100%" />
+</picture>
 
 </div>
