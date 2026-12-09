@@ -3,6 +3,7 @@
 (dark and light). Each button and badge is its own image so it can carry its own link.
 Run `python3 assets/intro.py` after editing.
 """
+import base64
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -152,17 +153,21 @@ def cert(t, c, theme):
     _, logo, brand_col, issuer, name, sub = c
     W, H = 290, 96
     o = [f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="12" fill="{t["panel"]}" stroke="{t["line"]}" stroke-width="1.5"/>',
-         f'<rect x="1" y="12" width="4" height="{H - 24}" rx="2" fill="{brand_col}"/>',
-         f'<rect x="18" y="22" width="52" height="52" rx="12" fill="{brand_col}" fill-opacity="{0.16 if theme == "dark" else 0.1}"/>']
-    # simple drawn icon + short name in the brand colour (original drawings, no trademarked logos)
-    o.append(f'<g transform="translate(32 27)">{CERT_ICONS[c[0]](brand_col)}</g>')
-    o.append(f'<text x="44" y="68" text-anchor="middle" font-weight="900" font-size="10" letter-spacing="0.6" fill="{brand_col}">{escape(logo)}</text>')
-    o.append(f'<text x="84" y="34" font-weight="800" font-size="13" letter-spacing="1.4" fill="{t["muted"]}">{escape(issuer)}</text>')
+         f'<rect x="1" y="12" width="4" height="{H - 24}" rx="2" fill="{brand_col}"/>']
+    # the real badge (earned and verifiable on Credly) or, for TryHackMe, its real logo
+    png = OUT / "src" / f"{c[0]}.png"
+    if png.exists():
+        data = base64.b64encode(png.read_bytes()).decode()
+        o.append(f'<image x="14" y="11" width="74" height="74" href="data:image/png;base64,{data}"/>')
+    else:
+        o.append(f'<rect x="16" y="14" width="68" height="68" rx="14" fill="#212C42"/>')
+        o.append(f'<path transform="translate(29 27) scale(1.75)" d="{ICONS["tryhackme"]["d"]}" fill="#FFFFFF"/>')
+    o.append(f'<text x="100" y="34" font-weight="800" font-size="13" letter-spacing="1.4" fill="{t["muted"]}">{escape(issuer)}</text>')
     size = 20
-    while tw(name, size, True) > W - 84 - 14 and size > 15:
+    while tw(name, size, True) > W - 100 - 12 and size > 15:
         size -= 1
-    o.append(f'<text x="84" y="59" font-weight="800" font-size="{size}" fill="{t["text"]}">{escape(name)}</text>')
-    o.append(f'<text x="84" y="82" font-size="15" fill="{t["muted"]}">{escape(sub)}</text>')
+    o.append(f'<text x="100" y="59" font-weight="800" font-size="{size}" fill="{t["text"]}">{escape(name)}</text>')
+    o.append(f'<text x="100" y="82" font-size="15" fill="{t["muted"]}">{escape(sub)}</text>')
     return svg(W, H, f"{issuer.title()} {name}, {sub}", "".join(o))
 
 
