@@ -191,10 +191,54 @@ def cert(t, c, theme):
     return svg(W, H, f"{issuer.title()} {name}, {sub}", "".join(o))
 
 
+# ----------------------------------------------------------------- outro ----
+def outro(t):
+    W, H = 1200, 270
+    o = [f'<path d="M1 1 H{W - 30} L{W - 1} 30 V{H - 1} H1 Z" fill="{t["panel"]}" stroke="{t["line"]}" stroke-width="1.5"/>',
+         f'<path d="M{W - 30} 1 L{W - 1} 30" stroke="{t["magenta"]}" stroke-width="2"/>',
+         f'<linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="{t["magenta"]}" stop-opacity="0"/><stop offset="0.5" stop-color="{t["magenta"]}"/><stop offset="1" stop-color="{t["magenta"]}" stop-opacity="0"/></linearGradient>',
+         f'<clipPath id="pc"><path d="M1 1 H{W - 30} L{W - 1} 30 V{H - 1} H1 Z"/></clipPath>',
+         f'<rect class="glint" clip-path="url(#pc)" x="0" y="1" width="200" height="2" fill="url(#gl)"/>',
+         JN_LOGO.format(x=W / 2 - 22, y=26).replace('width="30" height="30"', 'width="44" height="44"')]
+    parts = [("PRIVACY", t["cyan"]), ("SECURITY", t["magenta"]), ("CRAFT", t["yellow"])]
+    spans = []
+    for i, (txt, col) in enumerate(parts):
+        if i:
+            spans.append(f'<tspan fill="{t["muted"]}">  ·  </tspan>')
+        spans.append(f'<tspan fill="{col}">{txt}</tspan>')
+    o.append(f'<text x="{W / 2}" y="100" text-anchor="middle" font-weight="800" font-size="14" letter-spacing="2.4" xml:space="preserve">{"".join(spans)}</text>')
+    hl = (f'<tspan fill="#FCEE0A" stroke="#FCEE0A" stroke-width="16" stroke-linejoin="round">protecting,</tspan>')
+    o.append(f'<text x="{W / 2}" y="148" text-anchor="middle" font-weight="800" font-size="32" fill="transparent" xml:space="preserve" aria-hidden="true">'
+             f'I believe life, privacy and data deserve\u2005{hl}</text>')
+    o.append(f'<text x="{W / 2}" y="148" text-anchor="middle" font-weight="800" font-size="32" letter-spacing="-0.3" fill="{t["text"]}" xml:space="preserve">'
+             f'I believe life, privacy and data deserve\u2005<tspan fill="#0A0A14">protecting,</tspan></text>')
+    o.append(f'<text x="{W / 2}" y="190" text-anchor="middle" font-weight="800" font-size="32" letter-spacing="-0.3" fill="{t["text"]}">and I build that way.</text>')
+    label = "Open to full-time roles from January 2027 · Toronto, ON"
+    w = tw(label, 16, True) + 52
+    x = (W - w) / 2
+    o.append(f'<rect x="{x:.0f}" y="214" width="{w:.0f}" height="36" rx="18" fill="{t["green"]}" fill-opacity="0.12" stroke="{t["green"]}"/>')
+    o.append(f'<circle class="pulse" cx="{x + 22:.0f}" cy="232" r="5" fill="{t["green"]}"/>')
+    o.append(f'<text x="{x + 38:.0f}" y="238" font-weight="700" font-size="16" fill="{t["green"]}">{escape(label)}</text>')
+    return svg(W, H, "I believe life, privacy and data deserve protecting, and I build that way. Open to full-time roles from January 2027, Toronto, ON.", "".join(o))
+
+
+def waves(t):
+    W, H = 1200, 80
+    body = (f'<linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="{t["magenta"]}"/><stop offset="0.5" stop-color="#7A2EE8"/><stop offset="1" stop-color="{t["cyan"]}"/></linearGradient>'
+            f'<path class="w1" d="M-200 40 C 100 6, 300 74, 600 40 S 1100 6, 1400 40 V{H} H-200 Z" fill="url(#f)" opacity="0.35"/>'
+            f'<path class="w2" d="M-200 52 C 150 24, 350 84, 650 52 S 1150 24, 1450 52 V{H} H-200 Z" fill="url(#f)" opacity="0.65"/>'
+)
+    css = (".w1 { animation: drift 9s ease-in-out infinite alternate; } .w2 { animation: drift 13s ease-in-out infinite alternate-reverse; }"
+           " @keyframes drift { to { transform: translateX(-120px); } }")
+    return svg(W, H, "JN", body, css).replace('role="img" aria-labelledby="t"', 'role="presentation" aria-hidden="true"')
+
+
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
     for theme, t in T.items():
         (OUT / f"status-{theme}.svg").write_text(panel(t), encoding="utf-8")
+        (OUT / f"outro-{theme}.svg").write_text(outro(t), encoding="utf-8")
+        (OUT / f"waves-{theme}.svg").write_text(waves(t), encoding="utf-8")
         for b in BUTTONS:
             (OUT / f"contact-{b[0]}-{theme}.svg").write_text(button(t, b), encoding="utf-8")
         for c in CERTS:

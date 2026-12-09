@@ -286,4 +286,4 @@ for theme, t in THEMES.items():
     write(f"typing-{theme}.svg", typing(t, theme))
     write(f"divider-{theme}.svg", divider(t, theme))
     write(f"stack-{theme}.svg", tech(t, theme))
-    write(f"footer-{theme}.svg", footer(t, theme))
+    # footer art now lives in intro.py (outro + waves)

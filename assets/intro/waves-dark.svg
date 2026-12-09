@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 80" width="1200" height="80" role="presentation" aria-hidden="true">
+  <title id="t">JN</title>
+  <style>
+    text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity: 0.3; } }
+    .glint { animation: glint 7s ease-in-out infinite; }
+    @keyframes glint { 0% { transform: translateX(-200px); } 55%, 100% { transform: translateX(1400px); } }
+    .w1 { animation: drift 9s ease-in-out infinite alternate; } .w2 { animation: drift 13s ease-in-out infinite alternate-reverse; } @keyframes drift { to { transform: translateX(-120px); } }
+    @media (prefers-reduced-motion: reduce){ * { animation: none !important; } }
+  </style>
+  <linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#FF2E9C"/><stop offset="0.5" stop-color="#7A2EE8"/><stop offset="1" stop-color="#00F0FF"/></linearGradient><path class="w1" d="M-200 40 C 100 6, 300 74, 600 40 S 1100 6, 1400 40 V80 H-200 Z" fill="url(#f)" opacity="0.35"/><path class="w2" d="M-200 52 C 150 24, 350 84, 650 52 S 1150 24, 1450 52 V80 H-200 Z" fill="url(#f)" opacity="0.65"/>
+</svg>

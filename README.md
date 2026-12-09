@@ -171,13 +171,10 @@
 
 <div align="center">
 
-I believe life, privacy and data deserve protecting, and I build that way.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/outro-dark.svg" /><img src="assets/intro/outro-light.svg" alt="I believe life, privacy and data deserve protecting, and I build that way. Open to full-time roles from January 2027, Toronto, ON." width="100%" /></picture>
 
-**[juanpnaranjo.com](https://juanpnaranjo.com) · [LinkedIn](https://www.linkedin.com/in/juan-naranjo-a7a72b276/) · juan@juanpnaranjo.com**
+<a href="https://juanpnaranjo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/contact-portfolio-dark.svg" /><img src="assets/intro/contact-portfolio-light.svg" alt="Portfolio: juanpnaranjo.com" width="32%" /></picture></a> <a href="https://www.linkedin.com/in/juan-naranjo-a7a72b276/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/contact-linkedin-dark.svg" /><img src="assets/intro/contact-linkedin-light.svg" alt="LinkedIn: Juan Naranjo" width="32%" /></picture></a> <a href="mailto:juan@juanpnaranjo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/contact-email-dark.svg" /><img src="assets/intro/contact-email-light.svg" alt="Email: juan@juanpnaranjo.com" width="32%" /></picture></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
-  <img src="assets/footer-light.svg" alt="" width="100%" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/waves-dark.svg" /><img src="assets/intro/waves-light.svg" alt="" width="100%" /></picture>
 
 </div>
