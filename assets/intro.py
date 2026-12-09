@@ -26,6 +26,7 @@ G = {  # 24x24 stroke glyphs
     "mail": "M3 6h18v12H3z M3 7l9 6 9-6",
     "cloud": "M7 18h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.1 9.6 4.2 4.2 0 0 0 7 18z",
     "arrow": "M7 17L17 7 M9 7h8v8",
+    "chat": "M4 5h16v11H9l-5 4z M8 9.5h8 M8 12.5h5",
     "shield": "M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z M9 12l2 2 4-4",
     "flag": "M5 21V4 M5 4h11l-2 4 2 4H5",
 }
@@ -78,7 +79,7 @@ def panel(t):
         o.append(f'<text x="{W / 2}" y="{y}" text-anchor="middle" font-weight="800" font-size="30" letter-spacing="-0.4" fill="{t["text"]}">{escape(ln)}</text>')
         y += 40
     # status chips, centred as a group
-    chips = [("pin", "Toronto, ON", t["text"], False), ("dot", "Open to full-time roles from January 2027", t["green"], True)]
+    chips = [("pin", "Toronto, ON", t["text"], False), ("chat", "English: CELPIP level 10", t["text"], False), ("dot", "Open to full-time roles from January 2027", t["green"], True)]
     widths = [tw(c[1], 16, True) + 52 for c in chips]
     total = sum(widths) + 12 * (len(chips) - 1)
     x = (W - total) / 2
@@ -95,7 +96,7 @@ def panel(t):
     o.append(f'<text x="{W / 2}" y="{cy + 66}" text-anchor="middle" font-size="16" fill="{t["muted"]}">'
              f'Hybrid, on-site or remote  ·  No sponsorship needed (Post-Graduation Work Permit)</text>')
     title = ("Cloud & DevOps · Full-Stack Developer · Security-minded. I build web applications, then build and secure "
-             "the infrastructure they run on, as code. Toronto, ON · Open to full-time roles "
+             "the infrastructure they run on, as code. Toronto, ON · English: CELPIP level 10 · Open to full-time roles "
              "from January 2027. Hybrid, on-site or remote · No sponsorship needed (Post-Graduation Work Permit).")
     return svg(W, H, title, "".join(o))
 
@@ -193,7 +194,7 @@ def cert(t, c, theme):
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
     for theme, t in T.items():
-        (OUT / f"panel-{theme}.svg").write_text(panel(t), encoding="utf-8")
+        (OUT / f"status-{theme}.svg").write_text(panel(t), encoding="utf-8")
         for b in BUTTONS:
             (OUT / f"contact-{b[0]}-{theme}.svg").write_text(button(t, b), encoding="utf-8")
         for c in CERTS:

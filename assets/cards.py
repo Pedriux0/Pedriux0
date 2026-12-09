@@ -10,9 +10,10 @@ import json
 import re
 from pathlib import Path
 from xml.sax.saxutils import escape
+import base64
 
 HERE = Path(__file__).parent
-OUT = HERE / "cards"
+OUT = HERE / "work"
 ICONS = json.loads((HERE / "icons.json").read_text())
 
 SANS = "'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
@@ -80,15 +81,15 @@ PROJECTS = [
 ]
 
 CLIENTS = [
-    dict(slug="mait", title="MAIT Platform", status="Client", pill="Client · live", roles=["Client"],
+    dict(slug="mait", shot="mait", shot_fit="meet", title="MAIT Platform", status="Client", pill="Client · live", roles=["Client"],
          impact="Production SaaS serving real users, with role-based access and Stripe billing",
          meta="Freelance client project", tags=["NestJS", "Next.js", "Stripe", "Docker"],
          links=[("Live site", "https://multilateralliance.com")]),
-    dict(slug="burgerfest", title="Hamilton Burger Fest", status="Client", pill="Client · live", roles=["Client"],
+    dict(slug="burgerfest", shot="burgerfest", title="Hamilton Burger Fest", status="Client", pill="Client · live", roles=["Client"],
          impact="Festival platform whose traffic passed 3× its hosting quota: 17.3 GB against 5.5 GB",
          place="Hamilton, ON", meta="Sep 2026", tags=["React", "TypeScript", "Supabase"],
          links=[("Live site", "https://www.hamiltonburgerfest.com")]),
-    dict(slug="spotless", title="Spotless Clean Ing", status="Client", pill="Client · live", roles=["Client"],
+    dict(slug="spotless", shot="spotless", title="Spotless Clean Ing", status="Client", pill="Client · live", roles=["Client"],
          impact="First version raised online bookings by 30%; Astro rebuild cut images from 48 MB to under 10 MB",
          place="Hamilton & GTA", meta="Oct 2026 rebuild", tags=["Astro", "Tailwind CSS", "SEO"],
          links=[("Live site", "https://www.spotlessclean.ca")]),
@@ -158,7 +159,13 @@ def icon(name, x, y, col, size=16):
             f'stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>')
 
 
+BAND = 150
+
+
 def card(p, n, t, theme):
+    from logos import has_logo, logo_tile
+    band = BAND if p.get("shot") else 0
+    H = 300 + band
     lane = t["lane"][p["roles"][0]]
     stat_col = t["status"][p["status"]]
     parts = []
@@ -166,7 +173,16 @@ def card(p, n, t, theme):
     parts.append(f'<path d="M1 1 H{W - 26} L{W - 1} 26 V{H - 1} H1 Z" fill="{t["panel"]}" stroke="{t["line"]}" stroke-width="1.5"/>')
     parts.append(f'<path d="M{W - 26} 1 L{W - 1} 26" stroke="{lane}" stroke-width="2"/>')
     parts.append(f'<rect x="1" y="1" width="5" height="{H - 2}" fill="{lane}"/>')
+    if band:
+        data = base64.b64encode((HERE / "shots" / f'{p["shot"]}.jpg').read_bytes()).decode()
+        fit = "xMidYMid meet" if p.get("shot_fit") == "meet" else "xMidYMid slice"
+        parts.append(f'<clipPath id="band"><path d="M6 1 H{W - 26} L{W - 1} 26 V{band} H6 Z"/></clipPath>')
+        parts.append(f'<g clip-path="url(#band)"><rect x="6" y="1" width="{W - 7}" height="{band}" fill="#FFFFFF"/>'
+                     f'<image x="6" y="1" width="{W - 7}" height="{band - 1}" preserveAspectRatio="{fit}" href="data:image/jpeg;base64,{data}"/>'
+                     f'<rect x="6" y="{band - 40}" width="{W - 7}" height="40" fill="url(#fade)"/></g>')
+        parts.append(f'<line x1="6" y1="{band}" x2="{W - 1}" y2="{band}" stroke="{lane}" stroke-width="2"/>')
     parts.append(f'<rect class="glint" x="1" y="1" width="140" height="2" fill="url(#g)"/>')
+    parts.append(f'<g transform="translate(0 {band})">')
     # role lanes, top right
     rx = W - 40
     for role in reversed(p["roles"]):
@@ -203,21 +219,22 @@ def card(p, n, t, theme):
         mx += 20 + tw(p["place"], 15, True) + 12
     parts.append(f'<text class="meta" x="{mx:.0f}" y="{y}" fill="{t["muted"]}">{escape(p["meta"])}</text>')
     # tag chips
-    cx, cy = PAD, H - PAD - 32
+    cx, cy = PAD, 300 - PAD - 32
     for tag in p["tags"]:
-        has = tag in ICONS
+        has = has_logo(tag)
         w = tw(tag, 14, True) + (48 if has else 28)
         if cx + w > W - PAD:
             break
         parts.append(f'<rect x="{cx}" y="{cy}" width="{w:.0f}" height="32" rx="16" fill="{t["chip"]}" stroke="{t["chip_line"]}"/>')
         if has:
-            parts.append(icon(tag, cx + 12, cy + 8, lane))
+            parts.append(logo_tile(tag, cx + 5, cy + 4, 24))
         parts.append(f'<text class="chip" x="{cx + (36 if has else 14):.0f}" y="{cy + 21}" fill="{t["text"]}">{escape(tag)}</text>')
         cx += w + 8
+    parts.append("</g>")
     alt = f'{n:02d} {p["title"]}. {label}. {p["impact"]}. {(p.get("place") + ", ") if p.get("place") else ""}{p["meta"]}. Built with {", ".join(p["tags"])}.'
     return alt, f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t">
   <title id="t">{escape(alt)}</title>
-  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="{lane}" stop-opacity="0"/><stop offset="0.5" stop-color="{lane}"/><stop offset="1" stop-color="{lane}" stop-opacity="0"/></linearGradient></defs>
+  <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{t["panel"]}" stop-opacity="0"/><stop offset="1" stop-color="{t["panel"]}" stop-opacity="0.85"/></linearGradient><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="{lane}" stop-opacity="0"/><stop offset="0.5" stop-color="{lane}"/><stop offset="1" stop-color="{lane}" stop-opacity="0"/></linearGradient></defs>
   <style>
     text {{ font-family: {SANS}; }}
     .num {{ font-style: italic; font-weight: 800; font-size: 22px; }}

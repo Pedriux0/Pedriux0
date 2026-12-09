@@ -210,6 +210,9 @@ ICONS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 
 
 def icon(item, col):
+    from logos import has_logo, logo_tile
+    if has_logo(item):
+        return logo_tile(item, 9, 5, 24)
     ic = ICONS.get(item)
     if not ic:
         return ""
@@ -282,5 +285,5 @@ for theme, t in THEMES.items():
     write(f"header-{theme}.svg", header(t, theme))
     write(f"typing-{theme}.svg", typing(t, theme))
     write(f"divider-{theme}.svg", divider(t, theme))
-    write(f"tech-{theme}.svg", tech(t, theme))
+    write(f"stack-{theme}.svg", tech(t, theme))
     write(f"footer-{theme}.svg", footer(t, theme))
