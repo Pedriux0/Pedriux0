@@ -178,5 +178,5 @@ if __name__ == "__main__":
         for b in BUTTONS:
             (OUT / f"btn-{b[0]}-{theme}.svg").write_text(button(t, b), encoding="utf-8")
         for c in CERTS:
-            (OUT / f"cert-{c[0]}-{theme}.svg").write_text(cert(t, c, theme), encoding="utf-8")
+            (OUT / f"badge-{c[0]}-{theme}.svg").write_text(cert(t, c, theme), encoding="utf-8")
     print("wrote", len(list(OUT.glob("*.svg"))), "files")
