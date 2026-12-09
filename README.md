@@ -10,22 +10,14 @@
   <img src="assets/typing-light.svg" alt="Cloud &amp; DevOps: Terraform on AWS, k3s, Docker, GitHub Actions / Full-stack: React, TypeScript, Node, MySQL, Python / Security: Security+, TryHackMe top 4%, ransomware recovery" width="100%" />
 </picture>
 
-**Cloud & DevOps · Full-Stack Developer · Security-minded**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/intro/panel-dark.svg" />
+  <img src="assets/intro/panel-light.svg" alt="Cloud and DevOps, full-stack developer, security-minded. I build web applications, then build and secure the infrastructure they run on, as code. Toronto, ON. Mohawk College, December 2026. Open to full-time roles from January 2027. Hybrid, on-site or remote. No sponsorship needed (Post-Graduation Work Permit)." width="100%" />
+</picture>
 
-I build web applications, then build and secure the infrastructure they run on, as code.
+<a href="https://juanpnaranjo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/btn-portfolio-dark.svg" /><img src="assets/intro/btn-portfolio-light.svg" alt="Portfolio: juanpnaranjo.com" width="32%" /></picture></a> <a href="https://www.linkedin.com/in/juan-naranjo-a7a72b276/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/btn-linkedin-dark.svg" /><img src="assets/intro/btn-linkedin-light.svg" alt="LinkedIn: Juan Naranjo" width="32%" /></picture></a> <a href="mailto:juan@juanpnaranjo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/btn-email-dark.svg" /><img src="assets/intro/btn-email-light.svg" alt="Email: juan@juanpnaranjo.com" width="32%" /></picture></a>
 
-📍 Toronto, ON · 🎓 Mohawk College, Dec 2026 · ✅ **Open to full-time roles from January 2027**
-
-Hybrid, on-site or remote · No sponsorship needed (Post-Graduation Work Permit)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-juanpnaranjo.com-00F0FF?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwTTEyIDJhMTUgMTUgMCAwIDEgMCAyME0xMiAyYTE1IDE1IDAgMCAwIDAgMjAiLz48L3N2Zz4%3D)](https://juanpnaranjo.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan_Naranjo-7A2EE8?style=for-the-badge)](https://www.linkedin.com/in/juan-naranjo-a7a72b276/)
-[![Email](https://img.shields.io/badge/Email-juan%40juanpnaranjo.com-FF2E9C?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:juan@juanpnaranjo.com)
-
-[![AWS Certified Solutions Architect – Associate](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=flat-square)](https://www.credly.com/badges/06570130-286d-4e0d-994d-436bc341c647/public_url)
-[![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat-square&logo=comptia&logoColor=white)](https://www.credly.com/badges/28bf80cd-31ca-46cc-ace3-8d305c52766f/public_url)
-[![Microsoft Azure Fundamentals](https://img.shields.io/badge/Azure-AZ--900-0078D4?style=flat-square)](https://www.credly.com/badges/70016af8-3ecc-41fb-abbf-7f4b13a818e6/public_url)
-[![TryHackMe top 4%](https://img.shields.io/badge/TryHackMe-Top_4%25_·_76_rooms_·_12_badges-FCEE0A?style=flat-square)](https://tryhackme.com/p/JuanNP)
+<a href="https://www.credly.com/badges/06570130-286d-4e0d-994d-436bc341c647/public_url"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/cert-aws-dark.svg" /><img src="assets/intro/cert-aws-light.svg" alt="AWS Certified Solutions Architect – Associate (verify on Credly)" width="24%" /></picture></a> <a href="https://www.credly.com/badges/28bf80cd-31ca-46cc-ace3-8d305c52766f/public_url"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/cert-security-dark.svg" /><img src="assets/intro/cert-security-light.svg" alt="CompTIA Security+ (verify on Credly)" width="24%" /></picture></a> <a href="https://www.credly.com/badges/70016af8-3ecc-41fb-abbf-7f4b13a818e6/public_url"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/cert-azure-dark.svg" /><img src="assets/intro/cert-azure-light.svg" alt="Microsoft Azure Fundamentals AZ-900 (verify on Credly)" width="24%" /></picture></a> <a href="https://tryhackme.com/p/JuanNP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/cert-thm-dark.svg" /><img src="assets/intro/cert-thm-light.svg" alt="TryHackMe top 4%: 76 rooms, 12 badges" width="24%" /></picture></a>
 
 </div>
 

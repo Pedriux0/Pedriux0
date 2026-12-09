@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 64" width="390" height="64" role="img" aria-labelledby="t">
+  <title id="t">LinkedIn: Juan Naranjo</title>
+  <style>
+    text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity: 0.3; } }
+    .glint { animation: glint 7s ease-in-out infinite; }
+    @keyframes glint { 0% { transform: translateX(-200px); } 55%, 100% { transform: translateX(590px); } }
+    
+    @media (prefers-reduced-motion: reduce){ * { animation: none !important; } }
+  </style>
+  <path d="M1 1 H374 L389 16 V63 H1 Z" fill="#00F0FF" fill-opacity="0.08" stroke="#00F0FF" stroke-width="2"/><path transform="translate(20 20) scale(1.0)" d="M4 8h16v12H4z M9 8V5h6v3 M4 13h16" fill="none" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="56" y="39" font-size="19" fill="#00F0FF" xml:space="preserve"><tspan font-weight="800">LinkedIn</tspan>  Juan Naranjo</text><path transform="translate(346 21) scale(0.9)" d="M7 17L17 7 M9 7h8v8" fill="none" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
