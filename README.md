@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,50:7B3FE4,100:FF9900&height=170&section=header&text=Juan%20Naranjo&fontSize=46&fontColor=ffffff&fontAlignY=36" alt="Juan Pablo Naranjo" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,50:7A2EE8,100:FF2E9C&height=170&section=header&text=Juan%20Naranjo&fontSize=46&fontColor=ffffff&fontAlignY=36" alt="Juan Pablo Naranjo" width="100%" />
 
 **Cloud & DevOps · Full-Stack Developer · Security-minded**
 
@@ -8,20 +8,24 @@ I build web applications, then build and secure the infrastructure they run on, 
 
 📍 Toronto, ON · 🎓 Mohawk College, Dec 2026 · ✅ **Open to full-time roles from January 2027**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-juanpnaranjo.com-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwTTEyIDJhMTUgMTUgMCAwIDEgMCAyME0xMiAyYTE1IDE1IDAgMCAwIDAgMjAiLz48L3N2Zz4%3D)](https://juanpnaranjo.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan_Naranjo-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/juan-naranjo-a7a72b276/)
-[![Email](https://img.shields.io/badge/Email-juan%40juanpnaranjo.com-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:juan@juanpnaranjo.com)
+Hybrid, on-site or remote · No sponsorship needed (Post-Graduation Work Permit)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-juanpnaranjo.com-00F0FF?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwTTEyIDJhMTUgMTUgMCAwIDEgMCAyME0xMiAyYTE1IDE1IDAgMCAwIDAgMjAiLz48L3N2Zz4%3D)](https://juanpnaranjo.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan_Naranjo-7A2EE8?style=for-the-badge)](https://www.linkedin.com/in/juan-naranjo-a7a72b276/)
+[![Email](https://img.shields.io/badge/Email-juan%40juanpnaranjo.com-FF2E9C?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:juan@juanpnaranjo.com)
 
 [![AWS Certified Solutions Architect – Associate](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=flat-square)](https://www.credly.com/badges/06570130-286d-4e0d-994d-436bc341c647/public_url)
 [![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat-square&logo=comptia&logoColor=white)](https://www.credly.com/badges/28bf80cd-31ca-46cc-ace3-8d305c52766f/public_url)
 [![Microsoft Azure Fundamentals](https://img.shields.io/badge/Azure-AZ--900-0078D4?style=flat-square)](https://www.credly.com/badges/70016af8-3ecc-41fb-abbf-7f4b13a818e6/public_url)
+[![TryHackMe top 4%](https://img.shields.io/badge/TryHackMe-Top_4%25_·_76_rooms_·_12_badges-FCEE0A?style=flat-square)](https://tryhackme.com/p/JuanNP)
 
 </div>
 
-## ✨ At First
+## ✨ At a glance
 
-- ☁️ **Cloud, DevOps & full-stack:** Terraform on AWS, k3s, Docker, React, TypeScript, Node. Shipped and maintain **3 client sites** as a freelancer (Apr 2025 – Oct 2026)
+- ☁️ **Cloud, DevOps & full-stack:** Terraform on AWS, k3s, Docker, React, TypeScript, Node. Shipped **3 production sites for paying clients** as a freelancer (Apr 2025 – Oct 2026) and ran the Linux servers they live on (NGINX, PM2, TLS)
 - 🛡️ **Security:** CompTIA Security+, TryHackMe top 4%, PortSwigger Web Security Academy · 🥇 1st place, Terraform challenge, AWS Student Community Day (Sheridan College)
+- 🧯 **Incident response:** during my IT internship at Sertecpet (Quito), the company was hit by the BlackSuit ransomware group; I spent the rest of the summer restoring virtual machines, rebuilding backups and getting data back to the people who needed it
 - 🧭 **How I work:** secrets never live in code, and every project below says plainly what is built and what is still in progress
 
 ## 🏗️ Featured: Client Hosting as Code
@@ -63,7 +67,7 @@ Design decisions and trade-offs are written up in [DECISIONS.md](https://github.
 
 ## 🚀 Projects
 
-![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) ![Private](https://img.shields.io/badge/Private-6E7681?style=flat-square)
+![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) ![Code](https://img.shields.io/badge/Code-1F6FEB?style=flat-square) ![Private](https://img.shields.io/badge/Private-6E7681?style=flat-square)
 
 | | Project | Status | What it shows |
 |---|---|---|---|
@@ -73,7 +77,9 @@ Design decisions and trade-offs are written up in [DECISIONS.md](https://github.
 | 🛡️ | [aiops-agent](https://github.com/Pedriux0/aiops-agent) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Z-score + Isolation Forest anomaly detection; a policy engine routes each incident to AUTO, CONFIRM or ESCALATE, with phone push alerts · [video](https://youtu.be/aRi1Jj5Dbv0) |
 | 💻 | [inventory-ordering-portal](https://github.com/Pedriux0/inventory-ordering-portal) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Capstone: 3 user roles, 221 tests in a 6-job GitHub Actions pipeline on pull requests · [live site](https://inventoryorderingportal.cloud) |
 | 💻 | [daily-bugle-newsroom](https://github.com/Pedriux0/daily-bugle-newsroom) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Personal newsroom from publisher RSS (GNews and Google News as fallbacks), YouTube Data API and NYC Open Data, $0 per visit; caches serve the last good copy when a source fails |
-| 💻 | [juanpnaranjo.com](https://juanpnaranjo.com) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | My portfolio: React, Vite, Tailwind |
+| 💻 | [juanpnaranjo.com](https://juanpnaranjo.com) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | My portfolio, built and run on my own VPS: React, Vite, a hand-written WebGL background, enforced CSP, self-hosted fonts, a hardened contact form and verified client reviews; no trackers |
+| 💻 | [rolling-die-inventory](https://github.com/Pedriux0/rolling-die-inventory) | ![Code](https://img.shields.io/badge/Code-1F6FEB?style=flat-square) | Board game store inventory: Express + SQLite web app, a manager area behind bcrypt login, Discord slash commands on the same database and a live socket.io dashboard |
+| 🎮 | [flappy-kiro](https://github.com/Pedriux0/flappy-kiro) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | A browser game built in an afternoon to find out what an agentic IDE is actually good at · [play](https://pedriux0.github.io/flappy-kiro/) |
 | ☁️ | [Beer-Demand-Planning-Mini-Stack](https://github.com/Pedriux0/Beer-Demand-Planning-Mini-Stack) | ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) | Demand forecasting pipeline (pandas, scikit-learn) and a React dashboard, with its own CI pipeline; dashboard not published yet |
 | 🤖 | My Own Local LLM AGENT; Delman | ![Private](https://img.shields.io/badge/Private-6E7681?style=flat-square) | My private AI assistant, running a local model on my own hardware (~59 tokens/s). The agent is capped at 6 steps and 60 seconds, refuses any tool not on its allowlist, and passed 12 of 12 prompt-injection tests |
 
@@ -81,9 +87,9 @@ Design decisions and trade-offs are written up in [DECISIONS.md](https://github.
 
 | Client | What I delivered |
 |---|---|
-| **Spotless Clean** | Booking website; the client reports **30% more online bookings** |
+| **Spotless Clean Ing** | Booking website for a commercial cleaner in Hamilton and the GTA; the first version raised online bookings by **30%**. Rebuilt in Astro with one shared layout, eight city pages for local search and images cut from 48 MB to under 10 MB |
 | **Hamilton Burger Fest** | Event website whose traffic passed 3× its free hosting quota (17.3 GB against 5.5 GB) |
-| **MAIT** | Business website, built and maintained |
+| **MAIT** | Membership platform: multi-tenant auth with admin, editor and user roles, Stripe Checkout and billing webhooks, deployed with Docker behind NGINX |
 
 Recommendations from these clients are on my [LinkedIn](https://www.linkedin.com/in/juan-naranjo-a7a72b276/).
 
@@ -110,6 +116,6 @@ I believe life, privacy and data deserve protecting, and I build that way.
 
 **[juanpnaranjo.com](https://juanpnaranjo.com) · [LinkedIn](https://www.linkedin.com/in/juan-naranjo-a7a72b276/) · juan@juanpnaranjo.com**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9900,50:7B3FE4,100:0A66C2&height=110&section=footer" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E9C,50:7A2EE8,100:00F0FF&height=110&section=footer" alt="" width="100%" />
 
 </div>
