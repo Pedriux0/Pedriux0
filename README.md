@@ -43,42 +43,38 @@ Hybrid, on-site or remote · No sponsorship needed (Post-Graduation Work Permit)
 </picture>
 </p>
 
-## 🏗️ Featured: Client Hosting as Code
+## 🔋 Featured: BEE, Battery Estimated Expectation
 
-**[client-hosting-iac](https://github.com/Pedriux0/client-hosting-iac)** · ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) code only, nothing applied yet
+**[Build map](https://map.lowbee.app)** · ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) 6 of 9 phases done · ![Private](https://img.shields.io/badge/Private_code-6E7681?style=flat-square) · hosted on a **Hostinger VPS**
 
-The AWS environment I'd want for hosting small-business client sites, written entirely in Terraform: a two-AZ VPC, a container web tier in an Auto Scaling group, a private database, TLS at the load balancer, a web application firewall, and encryption keys and secrets kept out of the code.
+A free iPhone web app that predicts what time your battery will run low and alerts the people who would worry at 10%. I run it on single-node k3s on a Hostinger VPS, built since November 2026 with one contributor and planned in Linear. In simulation it was off by **48 minutes** on average over eight hours, against **179** for a straight-line estimate.
 
 ```mermaid
 flowchart LR
-    user["Visitor"] --> alb["Application Load Balancer<br/>TLS certificate from ACM"]
-    waf["WAFv2 web ACL"] -. "filters requests" .- alb
-    subgraph vpc["VPC across 2 availability zones"]
-        alb --> web["Web tier<br/>Auto Scaling group · Docker"]
-        web --> rds[("RDS MySQL<br/>private subnets")]
+    phone["iPhone<br/>iOS Shortcut"] -- "battery level only" --> gw
+    weather["Environment Canada<br/>GeoMet API"] -. "weather" .-> worker
+    subgraph vps["Hostinger VPS · single-node k3s"]
+        gw["Gateway<br/>only way in (network policies)"] --> api["Node API"]
+        api --> db[("MySQL<br/>raw readings kept 30 days")]
+        worker["Forecast worker<br/>learns each phone's day, hour by hour"] --> db
+        worker --> alert["10% alert<br/>to family"]
     end
-    ecr["ECR<br/>container image"] -. "image pull" .-> web
-    sm["Secrets Manager<br/>database credentials"]
-    kms["KMS key"] -. "encrypts" .-> rds
-    kms -. "encrypts" .-> sm
+    tf["Terraform<br/>DNS + cluster add-ons"] -. "manages" .-> vps
+    ci["CI<br/>scan + pin every image by digest"] -. "deploys" .-> api
+    wg["WireGuard"] -. "private access" .- vps
 
     classDef ext fill:#E7ECF3,stroke:#6E7681,color:#1F2328
-    classDef net fill:#8C4FFF,stroke:#5A2FB0,color:#ffffff
+    classDef app fill:#673DE6,stroke:#3D1F9E,color:#ffffff
     classDef sec fill:#DD344C,stroke:#A1162B,color:#ffffff
     classDef db fill:#2E73B8,stroke:#1B4F80,color:#ffffff
-    class user ext
-    class alb,web net
-    class ecr ext
-    class waf,kms,sm sec
-    class rds db
-    style vpc fill:#FFF4E5,stroke:#FF9900,stroke-width:2px,color:#1F2328
+    class phone,weather,tf ext
+    class gw,api,worker,alert app
+    class ci,wg sec
+    class db db
+    style vps fill:#F1ECFF,stroke:#673DE6,stroke-width:2px,color:#1F2328
 ```
 
-<!-- CI_CHECKS_START -->
-**Checked on every pull request:** a [check](https://github.com/Pedriux0/client-hosting-iac/blob/main/scripts/public_ports_check.py) fails it if anything except the load balancer is open to the internet or the database is public, alongside `terraform fmt`, `validate` and tflint. Actions are pinned to commit SHAs and secrets are scanned with gitleaks. A cost gate is in progress.
-<!-- CI_CHECKS_END -->
-
-Design decisions and trade-offs are written up in [DECISIONS.md](https://github.com/Pedriux0/client-hosting-iac/blob/main/DECISIONS.md).
+**Security by design:** no passwords and no location data, tokens stored only as hashes, and the app stays private behind WireGuard while the public build map tracks progress. The CI pipeline scans every image and pins it by digest; its first scan caught a critical CVE in the base image.
 
 <p align="center">
 <picture>
@@ -133,7 +129,7 @@ Recommendations from these clients are on my [LinkedIn](https://www.linkedin.com
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg" />
-  <img src="assets/tech-light.svg" alt="Cloud and infrastructure: AWS, Terraform, Docker, Kubernetes (k3s), Linux, NGINX, GitHub Actions. Languages and frameworks: TypeScript, JavaScript, Python, React, Node, Express, SQL (MySQL). Security: IAM least privilege, secrets management, CIS benchmarks, web security testing, TLS and hardening." width="100%" />
+  <img src="assets/tech-light.svg" alt="Cloud and infrastructure: AWS, Terraform, Docker, Kubernetes (k3s), Hostinger VPS, Linux, NGINX, GitHub Actions. Languages and frameworks: TypeScript, JavaScript, Python, React, Node, Express, SQL (MySQL). Security: IAM least privilege, secrets management, CIS benchmarks, web security testing, TLS and hardening." width="100%" />
 </picture>
 
 <p align="center">

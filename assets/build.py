@@ -199,7 +199,7 @@ def divider(t, theme):
 
 # ------------------------------------------------------------------ tech ----
 TECH = [
-    ("cyan", "CLOUD & INFRASTRUCTURE", ["AWS", "Terraform", "Docker", "Kubernetes (k3s)", "Linux", "NGINX", "GitHub Actions"]),
+    ("cyan", "CLOUD & INFRASTRUCTURE", ["AWS", "Terraform", "Docker", "Kubernetes (k3s)", "Hostinger VPS", "Linux", "NGINX", "GitHub Actions"]),
     ("yellow", "LANGUAGES & FRAMEWORKS", ["TypeScript", "JavaScript", "Python", "React", "Node", "Express", "SQL (MySQL)"]),
     ("magenta", "SECURITY", ["IAM least privilege", "Secrets management", "CIS benchmarks", "Web security testing", "TLS & hardening"]),
 ]
