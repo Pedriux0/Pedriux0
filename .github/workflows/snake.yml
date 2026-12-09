@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          persist-credentials: true
+          persist-credentials: false
 
       - name: Draw the snake
         uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
@@ -31,7 +31,8 @@ jobs:
 
       - name: Publish to the output branch
         run: |
-          cd dist
+          mkdir -p "$RUNNER_TEMP/out" && cp dist/snake-dark.svg dist/snake-light.svg "$RUNNER_TEMP/out/"
+          cd "$RUNNER_TEMP/out"
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
