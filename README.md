@@ -128,8 +128,8 @@ Recommendations from these clients are on my [LinkedIn](https://www.linkedin.com
 ## 🧰 Tech
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg" />
-  <img src="assets/tech-light.svg" alt="Cloud and infrastructure: AWS, Terraform, Docker, Kubernetes (k3s), Hostinger VPS, Linux, NGINX, GitHub Actions. Languages and frameworks: TypeScript, JavaScript, Python, React, Node, Express, SQL (MySQL). Security: IAM least privilege, secrets management, CIS benchmarks, web security testing, TLS and hardening." width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg?v=2" />
+  <img src="assets/tech-light.svg?v=2" alt="Cloud and infrastructure: AWS, Terraform, Docker, Kubernetes (k3s), Hostinger VPS, Linux, NGINX, GitHub Actions. Languages and frameworks: TypeScript, JavaScript, Python, React, Node, Express, SQL (MySQL). Security: IAM least privilege, secrets management, CIS benchmarks, web security testing, TLS and hardening." width="100%" />
 </picture>
 
 <p align="center">
