@@ -11,13 +11,13 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/intro/panel-dark.svg" />
-  <img src="assets/intro/panel-light.svg" alt="Cloud and DevOps, full-stack developer, security-minded. I build web applications, then build and secure the infrastructure they run on, as code. Toronto, ON. Mohawk College, December 2026. Open to full-time roles from January 2027. Hybrid, on-site or remote. No sponsorship needed (Post-Graduation Work Permit)." width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/intro/panel-dark.svg?v=3" />
+  <img src="assets/intro/panel-light.svg?v=3" alt="Cloud and DevOps, full-stack developer, security-minded. I build web applications, then build and secure the infrastructure they run on, as code. Toronto, ON. Open to full-time roles from January 2027. Hybrid, on-site or remote. No sponsorship needed (Post-Graduation Work Permit)." width="100%" />
 </picture>
 
 <a href="https://juanpnaranjo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/btn-portfolio-dark.svg" /><img src="assets/intro/btn-portfolio-light.svg" alt="Portfolio: juanpnaranjo.com" width="32%" /></picture></a> <a href="https://www.linkedin.com/in/juan-naranjo-a7a72b276/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/btn-linkedin-dark.svg" /><img src="assets/intro/btn-linkedin-light.svg" alt="LinkedIn: Juan Naranjo" width="32%" /></picture></a> <a href="mailto:juan@juanpnaranjo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/btn-email-dark.svg" /><img src="assets/intro/btn-email-light.svg" alt="Email: juan@juanpnaranjo.com" width="32%" /></picture></a>
 
-<a href="https://www.credly.com/badges/06570130-286d-4e0d-994d-436bc341c647/public_url"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/cert-aws-dark.svg?v=2" /><img src="assets/intro/cert-aws-light.svg?v=2" alt="AWS Certified Solutions Architect – Associate (verify on Credly)" width="24%" /></picture></a> <a href="https://www.credly.com/badges/28bf80cd-31ca-46cc-ace3-8d305c52766f/public_url"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/cert-security-dark.svg?v=2" /><img src="assets/intro/cert-security-light.svg?v=2" alt="CompTIA Security+ (verify on Credly)" width="24%" /></picture></a> <a href="https://www.credly.com/badges/70016af8-3ecc-41fb-abbf-7f4b13a818e6/public_url"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/cert-azure-dark.svg?v=2" /><img src="assets/intro/cert-azure-light.svg?v=2" alt="Microsoft Azure Fundamentals AZ-900 (verify on Credly)" width="24%" /></picture></a> <a href="https://tryhackme.com/p/JuanNP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/cert-thm-dark.svg?v=2" /><img src="assets/intro/cert-thm-light.svg?v=2" alt="TryHackMe top 4%: 76 rooms, 12 badges" width="24%" /></picture></a>
+<a href="https://www.credly.com/badges/06570130-286d-4e0d-994d-436bc341c647/public_url"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/cert-aws-dark.svg?v=3" /><img src="assets/intro/cert-aws-light.svg?v=3" alt="AWS Certified Solutions Architect – Associate (verify on Credly)" width="24%" /></picture></a> <a href="https://www.credly.com/badges/28bf80cd-31ca-46cc-ace3-8d305c52766f/public_url"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/cert-security-dark.svg?v=3" /><img src="assets/intro/cert-security-light.svg?v=3" alt="CompTIA Security+ (verify on Credly)" width="24%" /></picture></a> <a href="https://www.credly.com/badges/70016af8-3ecc-41fb-abbf-7f4b13a818e6/public_url"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/cert-azure-dark.svg?v=3" /><img src="assets/intro/cert-azure-light.svg?v=3" alt="Microsoft Azure Fundamentals AZ-900 (verify on Credly)" width="24%" /></picture></a> <a href="https://tryhackme.com/p/JuanNP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/cert-thm-dark.svg?v=3" /><img src="assets/intro/cert-thm-light.svg?v=3" alt="TryHackMe top 4%: 76 rooms, 12 badges" width="24%" /></picture></a>
 
 </div>
 
@@ -35,38 +35,14 @@
 </picture>
 </p>
 
-## 🔋 Featured: BEE, Battery Estimated Expectation
+## 🐝 Featured: BEE
 
-**[Build map](https://map.lowbee.app)** · ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) 6 of 9 phases done · ![Private](https://img.shields.io/badge/Private_code-6E7681?style=flat-square) · hosted on a **Hostinger VPS**
+<a href="https://map.lowbee.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bee-dark.svg" />
+  <img src="assets/bee-light.svg" alt="Featured project: BEE, Battery Estimated Expectation. A free iPhone web app that predicts what time your battery will run low and alerts the people who would worry at 10%. In progress: 6 of 9 phases done. Private code. Hosted on a Hostinger VPS, single-node k3s. Since November 2026, built with one contributor, planned in Linear. In an eight-hour simulation its average forecast error was 48 minutes, against 179 for a straight-line estimate. An iOS Shortcut sends readings through a gateway to a Node API and MySQL; a forecast worker uses Environment Canada GeoMet weather and sends the 10% alert. Terraform manages DNS and cluster add-ons, CI scans and digest-pins every image, WireGuard keeps the app private. Security by design: no passwords, no location data, tokens stored only as hashes, raw readings deleted after 30 days, private behind WireGuard, and the first image scan caught a critical CVE." width="100%" />
+</picture></a>
 
-A free iPhone web app that predicts what time your battery will run low and alerts the people who would worry at 10%. I run it on single-node k3s on a Hostinger VPS, built since November 2026 with one contributor and planned in Linear. In simulation it was off by **48 minutes** on average over eight hours, against **179** for a straight-line estimate.
-
-```mermaid
-flowchart LR
-    phone["iPhone<br/>iOS Shortcut"] -- "battery level only" --> gw
-    weather["Environment Canada<br/>GeoMet API"] -. "weather" .-> worker
-    subgraph vps["Hostinger VPS · single-node k3s"]
-        gw["Gateway<br/>only way in (network policies)"] --> api["Node API"]
-        api --> db[("MySQL<br/>raw readings kept 30 days")]
-        worker["Forecast worker<br/>learns each phone's day, hour by hour"] --> db
-        worker --> alert["10% alert<br/>to family"]
-    end
-    tf["Terraform<br/>DNS + cluster add-ons"] -. "manages" .-> vps
-    ci["CI<br/>scan + pin every image by digest"] -. "deploys" .-> api
-    wg["WireGuard"] -. "private access" .- vps
-
-    classDef ext fill:#E7ECF3,stroke:#6E7681,color:#1F2328
-    classDef app fill:#673DE6,stroke:#3D1F9E,color:#ffffff
-    classDef sec fill:#DD344C,stroke:#A1162B,color:#ffffff
-    classDef db fill:#2E73B8,stroke:#1B4F80,color:#ffffff
-    class phone,weather,tf ext
-    class gw,api,worker,alert app
-    class ci,wg sec
-    class db db
-    style vps fill:#F1ECFF,stroke:#673DE6,stroke-width:2px,color:#1F2328
-```
-
-**Security by design:** no passwords and no location data, tokens stored only as hashes, and the app stays private behind WireGuard while the public build map tracks progress. The CI pipeline scans every image and pins it by digest; its first scan caught a critical CVE in the base image.
+<p align="center"><sub><a href="https://map.lowbee.app">Follow the build on the public build map ↗</a> · code is in a private repo</sub></p>
 
 <p align="center">
 <picture>

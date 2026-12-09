@@ -77,8 +77,7 @@ def panel(t):
         o.append(f'<text x="{W / 2}" y="{y}" text-anchor="middle" font-weight="800" font-size="30" letter-spacing="-0.4" fill="{t["text"]}">{escape(ln)}</text>')
         y += 40
     # status chips, centred as a group
-    chips = [("pin", "Toronto, ON", t["text"], False), ("cap", "Mohawk College, Dec 2026", t["text"], False),
-             ("dot", "Open to full-time roles from January 2027", t["green"], True)]
+    chips = [("pin", "Toronto, ON", t["text"], False), ("dot", "Open to full-time roles from January 2027", t["green"], True)]
     widths = [tw(c[1], 16, True) + 52 for c in chips]
     total = sum(widths) + 12 * (len(chips) - 1)
     x = (W - total) / 2
@@ -95,7 +94,7 @@ def panel(t):
     o.append(f'<text x="{W / 2}" y="{cy + 66}" text-anchor="middle" font-size="16" fill="{t["muted"]}">'
              f'Hybrid, on-site or remote  ·  No sponsorship needed (Post-Graduation Work Permit)</text>')
     title = ("Cloud & DevOps · Full-Stack Developer · Security-minded. I build web applications, then build and secure "
-             "the infrastructure they run on, as code. Toronto, ON · Mohawk College, Dec 2026 · Open to full-time roles "
+             "the infrastructure they run on, as code. Toronto, ON · Open to full-time roles "
              "from January 2027. Hybrid, on-site or remote · No sponsorship needed (Post-Graduation Work Permit).")
     return svg(W, H, title, "".join(o))
 
@@ -125,11 +124,27 @@ def button(t, b):
 
 
 # ------------------------------------------------------------------ certs ----
+def _stroke(d, c, w=2.2):
+    return f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
+
+
+CERT_ICONS = {  # 24x24, drawn here
+    "aws": lambda c: _stroke("M7 17h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.1 8.6 4.2 4.2 0 0 0 7 17z", c)
+                     + _stroke("M8 20.5c2.6 1.4 5.4 1.4 8 0 M14.5 19.6l1.6.9-.6 1.6", c, 1.8),
+    "security": lambda c: _stroke("M12 2.5l8 3.2v5.6c0 5-3.4 8.8-8 10.7-4.6-1.9-8-5.7-8-10.7V5.7z", c)
+                          + _stroke("M12 8v7 M8.5 11.5h7", c, 2.6),
+    "azure": lambda c: f'<path d="M10.5 3h4.2L21 21h-5.2L13 13.4 9.4 21H3z" fill="{c}" fill-opacity="0.85"/>'
+                       + _stroke("M9 17h7", "#FFFFFF", 1.6),
+    "thm": lambda c: _stroke("M4 18.5V10a8 8 0 0 1 16 0v8.5 M4 18.5h16", c)
+                     + _stroke("M8.5 11l2.5 2-2.5 2 M13 15.5h3", c, 2),
+}
+
+
 CERTS = [
-    ("aws", None, "#FF9900", "AWS CERTIFIED", "Solutions Architect", "Associate · SAA-C03"),
-    ("security", "shield", "#E4002B", "COMPTIA", "Security+", "Verified on Credly"),
-    ("azure", None, "#0078D4", "MICROSOFT", "Azure Fundamentals", "AZ-900 · verified on Credly"),
-    ("thm", "flag", "#E0362F", "TRYHACKME", "Top 4%", "76 rooms · 12 badges"),
+    ("aws", "AWS", "#FF9900", "AWS CERTIFIED", "Solutions Architect", "Associate · SAA-C03"),
+    ("security", "Sec+", "#E4002B", "COMPTIA", "Security+", "Verified on Credly"),
+    ("azure", "AZ", "#0078D4", "MICROSOFT", "Azure Fundamentals", "AZ-900 · verified on Credly"),
+    ("thm", "THM", "#E0362F", "TRYHACKME", "Top 4%", "76 rooms · 12 badges"),
 ]
 
 
@@ -139,7 +154,9 @@ def cert(t, c, theme):
     o = [f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="12" fill="{t["panel"]}" stroke="{t["line"]}" stroke-width="1.5"/>',
          f'<rect x="1" y="12" width="4" height="{H - 24}" rx="2" fill="{brand_col}"/>',
          f'<rect x="18" y="22" width="52" height="52" rx="12" fill="{brand_col}" fill-opacity="{0.16 if theme == "dark" else 0.1}"/>']
-    o.append(glyph(logo or "cloud", 30, 34, brand_col, 1.17, 2.2))
+    # simple drawn icon + short name in the brand colour (original drawings, no trademarked logos)
+    o.append(f'<g transform="translate(32 27)">{CERT_ICONS[c[0]](brand_col)}</g>')
+    o.append(f'<text x="44" y="68" text-anchor="middle" font-weight="900" font-size="10" letter-spacing="0.6" fill="{brand_col}">{escape(logo)}</text>')
     o.append(f'<text x="84" y="34" font-weight="800" font-size="13" letter-spacing="1.4" fill="{t["muted"]}">{escape(issuer)}</text>')
     size = 20
     while tw(name, size, True) > W - 84 - 14 and size > 15:
