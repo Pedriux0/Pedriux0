@@ -31,10 +31,10 @@ Hybrid, on-site or remote · No sponsorship needed (Post-Graduation Work Permit)
 
 ## ✨ At a glance
 
-- ☁️ **Cloud, DevOps & full-stack:** Terraform on AWS, k3s, Docker, React, TypeScript, Node. Shipped **3 production sites for paying clients** as a freelancer (Apr 2025 – Oct 2026) and ran the Linux servers they live on (NGINX, PM2, TLS)
-- 🛡️ **Security:** CompTIA Security+, TryHackMe top 4%, PortSwigger Web Security Academy · 🥇 1st place, Terraform challenge, AWS Student Community Day (Sheridan College)
-- 🧯 **Incident response:** during my IT internship at Sertecpet (Quito), the company was hit by the BlackSuit ransomware group; I spent the rest of the summer restoring virtual machines, rebuilding backups and getting data back to the people who needed it
-- 🧭 **How I work:** secrets never live in code, and every project below says plainly what is built and what is still in progress
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/glance-dark.svg" />
+  <img src="assets/glance-light.svg" alt="Cloud, Devops &amp; Full-Stack: 3 production sites for paying clients. Freelance, Apr 2025 – Oct 2026. Terraform on AWS, k3s, Docker, React, TypeScript and Node, and I ran the Linux servers they live on (NGINX, PM2, TLS). Security: Top 4% on TryHackMe. CompTIA Security+ and PortSwigger Web Security Academy. 1st place, Terraform challenge, AWS Student Community Day (Sheridan College). Incident Response: BlackSuit ransomware recovery. IT intern at Sertecpet (Quito) when the company was hit. I spent the rest of the summer restoring virtual machines, rebuilding backups and getting data back to the people who needed it. How I Work: 0 secrets in code. Secrets never live in code, and every project below says plainly what is built and what is still in progress." width="100%" />
+</picture>
 
 <p align="center">
 <picture>
