@@ -140,12 +140,12 @@ def cert(t, c, theme):
          f'<rect x="1" y="12" width="4" height="{H - 24}" rx="2" fill="{brand_col}"/>',
          f'<rect x="18" y="22" width="52" height="52" rx="12" fill="{brand_col}" fill-opacity="{0.16 if theme == "dark" else 0.1}"/>']
     o.append(glyph(logo or "cloud", 30, 34, brand_col, 1.17, 2.2))
-    o.append(f'<text x="84" y="34" font-weight="800" font-size="11" letter-spacing="1.6" fill="{t["muted"]}">{escape(issuer)}</text>')
+    o.append(f'<text x="84" y="34" font-weight="800" font-size="13" letter-spacing="1.4" fill="{t["muted"]}">{escape(issuer)}</text>')
     size = 20
     while tw(name, size, True) > W - 84 - 14 and size > 15:
         size -= 1
     o.append(f'<text x="84" y="59" font-weight="800" font-size="{size}" fill="{t["text"]}">{escape(name)}</text>')
-    o.append(f'<text x="84" y="80" font-size="13" fill="{t["muted"]}">{escape(sub)}</text>')
+    o.append(f'<text x="84" y="82" font-size="15" fill="{t["muted"]}">{escape(sub)}</text>')
     return svg(W, H, f"{issuer.title()} {name}, {sub}", "".join(o))
 
 
