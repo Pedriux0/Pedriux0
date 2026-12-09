@@ -69,7 +69,7 @@ def build(theme, t):
         f'<stop offset="0.5" stop-color="{c}"/><stop offset="1" stop-color="{c}" stop-opacity="0"/></linearGradient>'
         for k, c in t["lane"].items())
     tiles = "".join(tile(d, (i % 2) * (TW + GAP), (i // 2) * (TH + GAP), t, i) for i, d in enumerate(TILES))
-    alt = " ".join(f'{d["label"].title()}: {d["stat"]} {d["unit"]}. {d["body"]}' for d in TILES)
+    alt = " ".join(f'{d["label"].title().replace("Devops", "DevOps")}: {d["stat"]} {d["unit"]}. {d["body"]}' for d in TILES)
     return alt, f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t">
   <title id="t">{escape(alt)}</title>
   <defs>{grads}</defs>
