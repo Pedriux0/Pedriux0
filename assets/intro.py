@@ -101,6 +101,25 @@ def panel(t):
 
 
 # ---------------------------------------------------------------- buttons ----
+JN_LOGO = ('<svg x="{x}" y="{y}" width="30" height="30" viewBox="0 0 64 64">'  # the portfolio's own monogram
+           '<path d="M10 0h54v54L54 64H0V10z" fill="#070b1c"/>'
+           '<path d="M10 1.5h52.5v51.9L53.4 62.5H1.5V10.6z" fill="none" stroke="#35d9ff" stroke-width="2.5" stroke-opacity=".7"/>'
+           '<path d="M22 15v25l-4 6h-7" fill="none" stroke="#f3ea3a" stroke-width="6.5" stroke-linecap="square"/>'
+           '<path d="M33 46V15l15 31V15" fill="none" stroke="#f3ea3a" stroke-width="6.5" stroke-linecap="square"/>'
+           '<path d="M46 56h10" stroke="#ff4d94" stroke-width="3"/></svg>')
+
+
+def contact_logo(name, x, y):
+    if name == "portfolio":
+        return JN_LOGO.format(x=x, y=y)
+    if name == "linkedin":
+        return (f'<g transform="translate({x} {y})"><rect width="30" height="30" rx="5" fill="#0A66C2"/>'
+                '<rect x="6" y="12" width="4.2" height="12" fill="#FFFFFF"/><circle cx="8.1" cy="7.6" r="2.5" fill="#FFFFFF"/>'
+                '<path d="M13 12h4v1.8c.7-1.3 2.2-2.2 4.2-2.2 3.4 0 4.6 2.1 4.6 5.6V24h-4.2v-6c0-1.6-.4-2.9-2.1-2.9s-2.4 1.3-2.4 3V24H13z" fill="#FFFFFF"/></g>')
+    return (f'<rect x="{x}" y="{y}" width="30" height="30" rx="7" fill="#FFFFFF"/>'
+            f'<path transform="translate({x + 4} {y + 4}) scale(0.92)" d="{ICONS["protonmail"]["d"]}" fill="#6D4AFF"/>')
+
+
 BUTTONS = [
     ("portfolio", "globe", "Portfolio", "juanpnaranjo.com", "yellow", True),
     ("linkedin", "brief", "LinkedIn", "Juan Naranjo", "cyan", False),
@@ -118,7 +137,7 @@ def button(t, b):
     if solid:  # the site's primary button is yellow on both themes
         o[0] = f'<path d="M1 1 H{W - 16} L{W - 1} 16 V{H - 1} H1 Z" fill="#FCEE0A" stroke="#FCEE0A" stroke-width="2"/>'
         fg = "#0A0A14"
-    o.append(glyph(g, 20, 20, fg, 1.0))
+    o.append(contact_logo(b[0], 16, 17))
     o.append(f'<text x="56" y="39" font-size="19" fill="{fg}" xml:space="preserve"><tspan font-weight="800">{escape(label)}</tspan>  {escape(value)}</text>')
     o.append(glyph("arrow", W - 44, 21, fg, 0.9))
     return svg(W, H, f"{label}: {value}", "".join(o))
@@ -176,7 +195,7 @@ if __name__ == "__main__":
     for theme, t in T.items():
         (OUT / f"panel-{theme}.svg").write_text(panel(t), encoding="utf-8")
         for b in BUTTONS:
-            (OUT / f"btn-{b[0]}-{theme}.svg").write_text(button(t, b), encoding="utf-8")
+            (OUT / f"contact-{b[0]}-{theme}.svg").write_text(button(t, b), encoding="utf-8")
         for c in CERTS:
             (OUT / f"badge-{c[0]}-{theme}.svg").write_text(cert(t, c, theme), encoding="utf-8")
     print("wrote", len(list(OUT.glob("*.svg"))), "files")
