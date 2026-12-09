@@ -85,21 +85,58 @@ flowchart LR
 
 ## 🚀 Projects
 
-![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) ![Code](https://img.shields.io/badge/Code-1F6FEB?style=flat-square) ![Private](https://img.shields.io/badge/Private-6E7681?style=flat-square)
-
-| | Project | Status | What it shows |
-|---|---|---|---|
-| ☁️ | [client-hosting-iac](https://github.com/Pedriux0/client-hosting-iac) | ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) | Terraform on AWS: two-AZ VPC, ALB + ACM, WAFv2, EC2 Auto Scaling web tier with ECR, private RDS, KMS, Secrets Manager; checked in CI |
-| ☁️ | [BEE build map](https://map.lowbee.app) | ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) | Battery forecast service on single-node k3s on a Hostinger VPS, provisioned with Terraform, built with a collaborator |
-| 🛡️ | [cloudguard](https://github.com/Pedriux0/cloudguard) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Read-only AWS audit CLI: 12 checks (11 mapped to CIS, 1 to AWS FSBP), MFA-session support, 64 tests · [demo](https://github.com/Pedriux0/cloudguard/blob/main/docs/demo.gif) |
-| 🛡️ | [aiops-agent](https://github.com/Pedriux0/aiops-agent) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Z-score + Isolation Forest anomaly detection; a policy engine routes each incident to AUTO, CONFIRM or ESCALATE, with phone push alerts · [video](https://youtu.be/aRi1Jj5Dbv0) |
-| 💻 | [inventory-ordering-portal](https://github.com/Pedriux0/inventory-ordering-portal) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Capstone: 3 user roles, 221 tests in a 6-job GitHub Actions pipeline on pull requests · [live site](https://inventoryorderingportal.cloud) |
-| 💻 | [daily-bugle-newsroom](https://github.com/Pedriux0/daily-bugle-newsroom) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | Personal newsroom from publisher RSS (GNews and Google News as fallbacks), YouTube Data API and NYC Open Data, $0 per visit; caches serve the last good copy when a source fails |
-| 💻 | [juanpnaranjo.com](https://juanpnaranjo.com) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | My portfolio, built and run on my own VPS: React, Vite, a hand-written WebGL background, enforced CSP, self-hosted fonts, a hardened contact form and verified client reviews; no trackers |
-| 💻 | [rolling-die-inventory](https://github.com/Pedriux0/rolling-die-inventory) | ![Code](https://img.shields.io/badge/Code-1F6FEB?style=flat-square) | Board game store inventory: Express + SQLite web app, a manager area behind bcrypt login, Discord slash commands on the same database and a live socket.io dashboard |
-| 🎮 | [flappy-kiro](https://github.com/Pedriux0/flappy-kiro) | ![Live](https://img.shields.io/badge/Live-2EA043?style=flat-square) | A browser game built in an afternoon to find out what an agentic IDE is actually good at · [play](https://pedriux0.github.io/flappy-kiro/) |
-| ☁️ | [Beer-Demand-Planning-Mini-Stack](https://github.com/Pedriux0/Beer-Demand-Planning-Mini-Stack) | ![In progress](https://img.shields.io/badge/In_progress-D29922?style=flat-square) | Demand forecasting pipeline (pandas, scikit-learn) and a React dashboard, with its own CI pipeline; dashboard not published yet |
-| 🤖 | My Own Local LLM AGENT; Delman | ![Private](https://img.shields.io/badge/Private-6E7681?style=flat-square) | My private AI assistant, running a local model on my own hardware (~59 tokens/s). The agent is capped at 6 steps and 60 seconds, refuses any tool not on its allowlist, and passed 12 of 12 prompt-injection tests |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Pedriux0/cloudguard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-cloudguard-dark.svg" /><img src="assets/cards/project-cloudguard-light.svg" alt="01 CloudGuard. Public code. Finds 12 common AWS misconfigurations and can&#x27;t change a thing in your account. 2026 · solo build. Built with Python, AWS IAM, CIS Benchmark, MFA." width="100%" /></picture></a>
+<br /><sub><a href="https://github.com/Pedriux0/cloudguard">Code</a> · <a href="https://github.com/Pedriux0/cloudguard/blob/main/docs/demo.gif">Demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://inventoryorderingportal.cloud"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-inventory-dark.svg" /><img src="assets/cards/project-inventory-light.svg" alt="02 Inventory &amp; Ordering Portal. Live. 221 tests in a six-job GitHub Actions pipeline, run on every pull request. Hamilton, ON, Capstone · v2.4.0 live. Built with React, Node, MariaDB, Cypress." width="100%" /></picture></a>
+<br /><sub><a href="https://inventoryorderingportal.cloud">Live site</a> · <a href="https://github.com/Pedriux0/inventory-ordering-portal">Code</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-delman-dark.svg" /><img src="assets/cards/project-delman-light.svg" alt="03 Delman. Private · phase 5 of 10. A private AI assistant on my own hardware, passed 12 of 12 prompt-injection tests. Since Nov 2026 · planned in Linear. Built with TypeScript, Node, Ollama, LangGraph.js." width="100%" /></picture>
+<br /><sub>🔒 Code is in a private repo</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Pedriux0/rolling-die-inventory"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-rolling-die-dark.svg" /><img src="assets/cards/project-rolling-die-light.svg" alt="04 The Rolling Die. Public code. Board game store inventory with a Discord bot that answers from live stock. Oct 2026 · college project. Built with Express, SQLite, Discord.js, socket.io." width="100%" /></picture></a>
+<br /><sub><a href="https://github.com/Pedriux0/rolling-die-inventory">Code</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Pedriux0/client-hosting-iac"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-client-hosting-dark.svg" /><img src="assets/cards/project-client-hosting-light.svg" alt="05 Client Hosting, as Code. In progress. Multi-AZ AWS hosting as Terraform, with a database the internet can&#x27;t reach. 2026 · code validated, not applied yet. Built with Terraform, AWS, VPC, Secrets Manager." width="100%" /></picture></a>
+<br /><sub><a href="https://github.com/Pedriux0/client-hosting-iac">Code</a> · <a href="https://github.com/Pedriux0/client-hosting-iac/blob/main/DECISIONS.md">Decisions</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://daily-bugglespiderman.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-daily-bugle-dark.svg" /><img src="assets/cards/project-daily-bugle-light.svg" alt="06 Daily Bugle Newsroom. Live. A live news site that costs $0 per visit: free data sources and a local AI model. 2026 · personal project. Built with React, Express.js, Ollama, RSS." width="100%" /></picture></a>
+<br /><sub><a href="https://daily-bugglespiderman.com/">Live site</a> · <a href="https://github.com/Pedriux0/daily-bugle-newsroom">Code</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Pedriux0/Beer-Demand-Planning-Mini-Stack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-beer-demand-dark.svg" /><img src="assets/cards/project-beer-demand-light.svg" alt="07 Beer Demand Planning. In progress. Forecasts demand per product and turns it into a weekly production plan. 2026 · solo build. Built with Python, pandas, scikit-learn, React." width="100%" /></picture></a>
+<br /><sub><a href="https://github.com/Pedriux0/Beer-Demand-Planning-Mini-Stack">Code</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://juanpnaranjo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-portfolio-dark.svg" /><img src="assets/cards/project-portfolio-light.svg" alt="08 Developer Portfolio. Live. Run on my own VPS: enforced CSP, self-hosted fonts and contact form, no trackers. 2026 · solo build. Built with React, Vite, Tailwind CSS, Node." width="100%" /></picture></a>
+<br /><sub><a href="https://juanpnaranjo.com">Live site</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Pedriux0/aiops-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-aiops-dark.svg" /><img src="assets/cards/project-aiops-light.svg" alt="09 AIOps Agent. Public code. Anomaly detection with confidence-tiered incident response. Prototype. Built with Python, FastAPI, scikit-learn, Claude API." width="100%" /></picture></a>
+<br /><sub><a href="https://github.com/Pedriux0/aiops-agent">Code</a> · <a href="https://youtu.be/aRi1Jj5Dbv0">Video</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://pedriux0.github.io/flappy-kiro/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/project-flappy-kiro-dark.svg" /><img src="assets/cards/project-flappy-kiro-light.svg" alt="10 Flappy Kiro. Live. Built in an afternoon to see what an agentic IDE is good at. 2026 · solo build. Built with JavaScript, Canvas, Kiro." width="100%" /></picture></a>
+<br /><sub><a href="https://pedriux0.github.io/flappy-kiro/">Play</a> · <a href="https://github.com/Pedriux0/flappy-kiro">Code</a></sub>
+</td>
+</tr>
+</table>
 
 <p align="center">
 <picture>
@@ -110,13 +147,27 @@ flowchart LR
 
 ## 🤝 Client work (freelance, Apr 2025 – Oct 2026)
 
-| Client | What I delivered |
-|---|---|
-| **Spotless Clean Ing** | Booking website for a commercial cleaner in Hamilton and the GTA; the first version raised online bookings by **30%**. Rebuilt in Astro with one shared layout, eight city pages for local search and images cut from 48 MB to under 10 MB |
-| **Hamilton Burger Fest** | Event website whose traffic passed 3× its free hosting quota (17.3 GB against 5.5 GB) |
-| **MAIT** | Membership platform: multi-tenant auth with admin, editor and user roles, Stripe Checkout and billing webhooks, deployed with Docker behind NGINX |
-
-Recommendations from these clients are on my [LinkedIn](https://www.linkedin.com/in/juan-naranjo-a7a72b276/).
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://multilateralliance.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/client-mait-dark.svg" /><img src="assets/cards/client-mait-light.svg" alt="01 MAIT Platform. Client · live. Production SaaS serving real users, with role-based access and Stripe billing. Freelance client project. Built with NestJS, Next.js, Stripe, Docker." width="100%" /></picture></a>
+<br /><sub><a href="https://multilateralliance.com">Live site</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.hamiltonburgerfest.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/client-burgerfest-dark.svg" /><img src="assets/cards/client-burgerfest-light.svg" alt="02 Hamilton Burger Fest. Client · live. Festival platform whose traffic passed 3× its hosting quota: 17.3 GB against 5.5 GB. Hamilton, ON, Sep 2026. Built with React, TypeScript, Supabase." width="100%" /></picture></a>
+<br /><sub><a href="https://www.hamiltonburgerfest.com">Live site</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.spotlessclean.ca"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/client-spotless-dark.svg" /><img src="assets/cards/client-spotless-light.svg" alt="03 Spotless Clean Ing. Client · live. First version raised online bookings by 30%; Astro rebuild cut images from 48 MB to under 10 MB. Hamilton &amp; GTA, Oct 2026 rebuild. Built with Astro, Tailwind CSS, SEO." width="100%" /></picture></a>
+<br /><sub><a href="https://www.spotlessclean.ca">Live site</a></sub>
+</td>
+<td width="50%" valign="middle" align="center">
+<b>Client recommendations</b><br /><sub>Written by these clients, on my <a href="https://www.linkedin.com/in/juan-naranjo-a7a72b276/">LinkedIn</a></sub>
+</td>
+</tr>
+</table>
 
 <p align="center">
 <picture>
