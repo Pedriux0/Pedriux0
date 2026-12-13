@@ -62,10 +62,10 @@ PROJECTS = [
          impact="A live news site that costs $0 per visit: free data sources and a local AI model",
          meta="2026 · personal project", tags=["React", "Express.js", "Ollama", "RSS"],
          links=[("Live site", "https://daily-bugglespiderman.com/"), ("Code", "https://github.com/Pedriux0/daily-bugle-newsroom")]),
-    dict(slug="beer-demand", title="Beer Demand Planning", status="In progress", roles=["AI"],
+    dict(slug="beer-demand", title="Beer Demand Planning", status="Live", pill="Live · in progress", roles=["AI"],
          impact="Forecasts demand per product and turns it into a weekly production plan",
          meta="2026 · solo build", tags=["Python", "pandas", "scikit-learn", "React"],
-         links=[("Code", "https://github.com/Pedriux0/Beer-Demand-Planning-Mini-Stack")]),
+         links=[("Dashboard", "https://pedriux0.github.io/Beer-Demand-Planning-Mini-Stack/"), ("Code", "https://github.com/Pedriux0/Beer-Demand-Planning-Mini-Stack")]),
     dict(slug="portfolio", title="Developer Portfolio", status="Live", roles=["Full-stack", "Security"],
          impact="Run on my own VPS: enforced CSP, self-hosted fonts and contact form, no trackers",
          meta="2026 · solo build", tags=["React", "Vite", "Tailwind CSS", "Node"],
@@ -78,6 +78,10 @@ PROJECTS = [
          impact="Built in an afternoon to see what an agentic IDE is good at",
          meta="2026 · solo build", tags=["JavaScript", "Canvas", "Kiro"],
          links=[("Play", "https://pedriux0.github.io/flappy-kiro/"), ("Code", "https://github.com/Pedriux0/flappy-kiro")]),
+    dict(slug="ai-lab", shot="lab", title="Local AI Lab", status="Private", pill="My own PC · Dec 2026", roles=["AI", "Security"],
+         impact="Runs a 35-billion-parameter model on a 16 GB GPU at home, with nothing exposed to the network",
+         meta="Personal project · separate from Delman", tags=["Ollama", "ComfyUI", "ROCm", "Linux"],
+         links=[], note="Images and clips above were generated on this PC"),
 ]
 
 CLIENTS = [
@@ -86,8 +90,8 @@ CLIENTS = [
          meta="Freelance client project", tags=["NestJS", "Next.js", "Stripe", "Docker"],
          links=[("Live site", "https://multilateralliance.com")]),
     dict(slug="burgerfest", shot="burgerfest", title="Hamilton Burger Fest", status="Client", pill="Client · live", roles=["Client"],
-         impact="Festival platform whose traffic passed 3× its hosting quota: 17.3 GB against 5.5 GB",
-         place="Hamilton, ON", meta="Sep 2026", tags=["React", "TypeScript", "Supabase"],
+         impact="6,430 visitors in 2026, 5.1K new in September; festival traffic passed 3× the hosting quota",
+         place="Hamilton, ON", meta="Sep 2026 · Google Analytics 4", tags=["React", "TypeScript", "Supabase"],
          links=[("Live site", "https://www.hamiltonburgerfest.com")]),
     dict(slug="spotless", shot="spotless", title="Spotless Clean Ing", status="Client", pill="Client · live", roles=["Client"],
          impact="First version raised online bookings by 30%; Astro rebuild cut images from 48 MB to under 10 MB",
@@ -127,7 +131,8 @@ def wrap(text, size, width):
     return lines
 
 
-NUM = re.compile(r"(\$?\d[\d.,]*(?:\s?(?:%|×|MB|GB))?)")
+# Years (20xx) are dates, not results, so they stay plain; "5.1K" keeps its K
+NUM = re.compile(r"((?<![\d.,])\$?(?!20\d\d\b)\d[\d.,]*(?:\s?(?:%|×|MB|GB)|K\b)?)")
 
 
 def impact_line(text, x, y, size, t):

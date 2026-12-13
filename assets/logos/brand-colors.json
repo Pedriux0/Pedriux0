@@ -9,5 +9,6 @@
  "Ollama": "#000000",
  "pandas": "#150458",
  "RSS": "#FFA500",
- "socket.io": "#010101"
+ "socket.io": "#010101",
+ "ROCm": "#ED1C24"
 }

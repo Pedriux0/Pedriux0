@@ -83,8 +83,8 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Pedriux0/Beer-Demand-Planning-Mini-Stack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/project-beer-demand-dark.svg" /><img src="assets/work/project-beer-demand-light.svg" alt="07 Beer Demand Planning. In progress. Forecasts demand per product and turns it into a weekly production plan. 2026 · solo build. Built with Python, pandas, scikit-learn, React." width="100%" /></picture></a>
-<br /><sub><a href="https://github.com/Pedriux0/Beer-Demand-Planning-Mini-Stack">Code</a></sub>
+<a href="https://pedriux0.github.io/Beer-Demand-Planning-Mini-Stack/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/project-beer-demand-dark.svg" /><img src="assets/work/project-beer-demand-light.svg" alt="07 Beer Demand Planning. Live · in progress. Forecasts demand per product and turns it into a weekly production plan. 2026 · solo build. Built with Python, pandas, scikit-learn, React." width="100%" /></picture></a>
+<br /><sub><a href="https://pedriux0.github.io/Beer-Demand-Planning-Mini-Stack/">Dashboard</a> · <a href="https://github.com/Pedriux0/Beer-Demand-Planning-Mini-Stack">Code</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://juanpnaranjo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/project-portfolio-dark.svg" /><img src="assets/work/project-portfolio-light.svg" alt="08 Developer Portfolio. Live. Run on my own VPS: enforced CSP, self-hosted fonts and contact form, no trackers. 2026 · solo build. Built with React, Vite, Tailwind CSS, Node." width="100%" /></picture></a>
@@ -99,6 +99,15 @@
 <td width="50%" valign="top">
 <a href="https://pedriux0.github.io/flappy-kiro/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/project-flappy-kiro-dark.svg" /><img src="assets/work/project-flappy-kiro-light.svg" alt="10 Flappy Kiro. Live. Built in an afternoon to see what an agentic IDE is good at. 2026 · solo build. Built with JavaScript, Canvas, Kiro." width="100%" /></picture></a>
 <br /><sub><a href="https://pedriux0.github.io/flappy-kiro/">Play</a> · <a href="https://github.com/Pedriux0/flappy-kiro">Code</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/project-ai-lab-dark.svg" /><img src="assets/work/project-ai-lab-light.svg" alt="11 Local AI Lab. My own PC · Dec 2026. Runs a 35-billion-parameter model on a 16 GB GPU at home, with nothing exposed to the network. Personal project · separate from Delman. Built with Ollama, ComfyUI, ROCm, Linux." width="100%" /></picture>
+<br /><sub>🖥️ Runs on my own PC · the images on the card were generated there</sub>
+</td>
+<td width="50%" valign="middle" align="center">
+<b>More projects</b><br /><sub>All 18 builds, with live figures, on <a href="https://juanpnaranjo.com">juanpnaranjo.com</a></sub>
 </td>
 </tr>
 </table>
@@ -119,7 +128,7 @@
 <br /><sub><a href="https://multilateralliance.com">Live site</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://www.hamiltonburgerfest.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/client-burgerfest-dark.svg" /><img src="assets/work/client-burgerfest-light.svg" alt="02 Hamilton Burger Fest. Client · live. Festival platform whose traffic passed 3× its hosting quota: 17.3 GB against 5.5 GB. Hamilton, ON, Sep 2026. Built with React, TypeScript, Supabase." width="100%" /></picture></a>
+<a href="https://www.hamiltonburgerfest.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/client-burgerfest-dark.svg" /><img src="assets/work/client-burgerfest-light.svg" alt="02 Hamilton Burger Fest. Client · live. 6,430 visitors in 2026, 5.1K new in September; festival traffic passed 3× the hosting quota. Hamilton, ON, Sep 2026 · Google Analytics 4. Built with React, TypeScript, Supabase." width="100%" /></picture></a>
 <br /><sub><a href="https://www.hamiltonburgerfest.com">Live site</a></sub>
 </td>
 </tr>
