@@ -12,7 +12,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/intro/status-dark.svg" />
-  <img src="assets/intro/status-light.svg" alt="Cloud and DevOps, full-stack developer, security-minded. I build web applications, then build and secure the infrastructure they run on, as code. Toronto, ON. English: CELPIP level 10. Open to full-time roles from January 2027. Hybrid, on-site or remote. No sponsorship needed (Post-Graduation Work Permit)." width="100%" />
+  <img src="assets/intro/status-light.svg" alt="Cloud and DevOps, full-stack developer, security-minded. I build web applications, then test and secure the infrastructure they run on, as code. Toronto, ON. English: CELPIP level 10. Open to full-time roles from January 2027. Hybrid, on-site or remote. No sponsorship needed (Post-Graduation Work Permit)." width="100%" />
 </picture>
 
 <a href="https://juanpnaranjo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/contact-portfolio-dark.svg" /><img src="assets/intro/contact-portfolio-light.svg" alt="Portfolio: juanpnaranjo.com" width="32%" /></picture></a> <a href="https://www.linkedin.com/in/juan-naranjo-a7a72b276/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/contact-linkedin-dark.svg" /><img src="assets/intro/contact-linkedin-light.svg" alt="LinkedIn: Juan Naranjo" width="32%" /></picture></a> <a href="mailto:juan@juanpnaranjo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intro/contact-email-dark.svg" /><img src="assets/intro/contact-email-light.svg" alt="Email: juan@juanpnaranjo.com" width="32%" /></picture></a>
